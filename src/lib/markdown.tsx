@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
+import { ChunkingDemo } from "@/components/notes/chunking-demo";
 import { DataPipeline } from "@/components/notes/data-pipeline";
+import { RrfDemo } from "@/components/notes/rrf-demo";
 import { SamplingDemo } from "@/components/notes/sampling-demo";
 import { SpeculativeDemo } from "@/components/notes/speculative-demo";
 
@@ -8,6 +10,8 @@ const WIDGETS: Record<string, () => ReactNode> = {
   "sampling-demo": () => <SamplingDemo />,
   "speculative-demo": () => <SpeculativeDemo />,
   "data-pipeline": () => <DataPipeline />,
+  "chunking-demo": () => <ChunkingDemo />,
+  "rrf-demo": () => <RrfDemo />,
 };
 
 /*
