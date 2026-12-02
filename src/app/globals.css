@@ -9,14 +9,13 @@
   --yc-line: #ebe6de;
   --yc-accent: #2f5574;
   --yc-accent-soft: #eef2f5;
-  /* Accent gradient: name, pointer spotlight, status card. */
-  --yc-g1: #60a5fa;
-  --yc-g2: #bae6fd;
-  --yc-g1-rgb: 96, 165, 250;
-  --yc-g2-rgb: 186, 230, 253;
-  /* Text needs more contrast on the cream background than the light end allows. */
+  /* Former gradient stops, now all the single accent so nothing renders as a gradient. */
+  --yc-g1: #2f5574;
+  --yc-g2: #2f5574;
+  --yc-g1-rgb: 47, 85, 116;
+  --yc-g2-rgb: 47, 85, 116;
   --yc-gt1: #2f5574;
-  --yc-gt2: #60a5fa;
+  --yc-gt2: #2f5574;
   /* Web fonts first so every platform renders the same faces: Inter + Noto Sans SC for body
      text, PT Serif + Noto Serif SC for headings. System faces are only fallbacks. */
   --yc-font-sans: var(--font-inter), "Inter", var(--font-noto-sans-sc), "PingFang SC", "Microsoft YaHei",
@@ -1226,4 +1225,40 @@ main {
   font-family: var(--yc-font-mono);
   font-size: 12px;
   color: var(--yc-ink);
+}
+
+/* Plain style: no motion, pointer effects, hover lifts or decorative marks. */
+*,
+*::before,
+*::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+[data-spotlight]::before {
+  display: none !important;
+}
+
+.yc-card:hover,
+.yc-mini-card:hover,
+.yc-prose figure:hover img,
+.yc-widget-button:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.yc-prose h2::before {
+  display: none;
+}
+
+.yc-prose tbody tr:hover {
+  background: none;
+}
+
+.yc-side-toc a.is-active {
+  transform: none;
+}
+
+.yc-widget {
+  background: #fff;
 }
