@@ -34,6 +34,8 @@ export default async function NotePage({ params }: NotePageProps) {
   if (!course || !note) notFound();
 
   const sections = [...note.body.matchAll(/^##\s+(.+)$/gm)].map((match) => match[1].trim());
+  // The writing series reads top to bottom, so it shows no contents list.
+  const showToc = sections.length >= 4 && course.unit !== "chapter";
   const notes = getNotes(course.slug);
   const index = notes.findIndex((entry) => entry.slug === note.slug);
   const previous = index > 0 ? notes[index - 1] : undefined;
@@ -58,7 +60,7 @@ export default async function NotePage({ params }: NotePageProps) {
             {note.summary ? <p className="yc-lead mt-3">{note.summary}</p> : null}
           </header>
 
-          {sections.length >= 4 ? (
+          {showToc ? (
             <nav aria-label="Contents" className="yc-toc yc-toc-inline mt-8">
               <p className="yc-meta uppercase tracking-wide">Contents</p>
               <ol>
@@ -98,7 +100,7 @@ export default async function NotePage({ params }: NotePageProps) {
           </nav>
         ) : null}
       </main>
-      {sections.length >= 4 ? (
+      {showToc ? (
         <nav aria-label="On this page" lang={course.lang} className="yc-side-toc">
           <p className="yc-meta uppercase tracking-wide">On this page</p>
           <ol>
