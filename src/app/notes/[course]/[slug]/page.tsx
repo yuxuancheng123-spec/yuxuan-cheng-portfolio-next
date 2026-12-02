@@ -4,8 +4,6 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteNav } from "@/components/site-nav";
 import { courses, getCourse } from "@/data/notes";
 import { renderMarkdown, slugify } from "@/lib/markdown";
-import { BlurText } from "@/components/motion/blur-text";
-import { NoteReading } from "@/components/motion/note-reading";
 import { getNote, getNotes } from "@/lib/notes";
 
 type NotePageProps = { params: Promise<{ course: string; slug: string }> };
@@ -55,7 +53,7 @@ export default async function NotePage({ params }: NotePageProps) {
               {note.date ? <span className="yc-meta normal-case tracking-normal"> · {note.date}</span> : null}
             </p>
             <h1 className="yc-h1 mt-2">
-              <BlurText text={note.title} step={28} className="yc-gradient-text" />
+              {note.title}
             </h1>
             {note.summary ? <p className="yc-lead mt-3">{note.summary}</p> : null}
           </header>
@@ -100,8 +98,6 @@ export default async function NotePage({ params }: NotePageProps) {
           </nav>
         ) : null}
       </main>
-      {/* Outside <main>: its entrance animation uses a transform, which would anchor fixed elements to it. */}
-      <NoteReading ids={sections.map((title) => slugify(title))} />
       {sections.length >= 4 ? (
         <nav aria-label="On this page" className="yc-side-toc">
           <p className="yc-meta uppercase tracking-wide">On this page</p>
