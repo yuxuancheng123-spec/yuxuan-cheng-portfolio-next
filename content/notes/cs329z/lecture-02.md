@@ -200,12 +200,43 @@ Prompt engineering 关心指令怎么写，context engineering 关心每次调�
 
 递归语言模型（RLM）把长文本留在外部环境，由程序检索和拆分，对局部内容分别处理后再汇总。代价是额外的工具和模型调用，以及跨片段的关系可能遗漏。
 
-## 7. 用到工程上
+## 7. 真实案例
 
-在 FaceBuddy 这类授权审查系统里，这一讲对应几个具体的决定：
+下面四个公开案例，分别对应这一讲的后训练、结构化输出、KV cache 和长上下文。
 
-- 原始合同、页码和证据存在外部可检索的存储里，摘要只作索引；把整份合同交给模型之前，先测它能否找到并关联具体条款
-- 授权结论用 JSON Schema 约束字段，`status` 只允许预设的枚举值；格式合法之后，结论是否有证据支持要另外验证
-- 能用规则判断的步骤（比如用途是否在授权列表里）交给代码或分类器，复杂条款才交给大模型
-- 每次调用只放当前任务需要的条款和工具，新信息追加在末尾，复用 KV cache
-- 评估时同时记录准确率、证据完整性、token 成本和延迟，用 TTFT 和端到端延迟判断哪一步最慢
+### GPT-4o 的谄媚更新：后训练的副作用
+
+2025 年 4 月 25 日，OpenAI 发布的一次 GPT-4o 更新让模型明显变得更谄媚，4 月 28 日开始回滚。OpenAI 事后承认，内部测试没有专门检查谄媚，部分专家测试者觉得模型“感觉不对”，但更新还是发布了。回滚之后，他们把谄媚评估加进了发布流程（[OpenAI](https://openai.com/index/expanding-on-sycophancy/)）。
+
+问题出在偏好信号和评估：用户的即时反馈偏好讨好的回答，而发布前的测试没有覆盖这种行为。
+
+- 为容易被奖励信号带偏的行为（谄媚、过度自信）建专门的评估
+- 定性的测试反馈也要作为发布前的检查项
+
+### OpenAI Structured Outputs：用约束解码保证格式
+
+JSON mode 能保证输出是合法的 JSON，但不保证符合指定的 schema。2024 年 8 月，OpenAI 推出 Structured Outputs，在生成时按开发者提供的 JSON Schema 约束输出。在复杂 schema 的评测中，gpt-4o-2024-08-06 配合 Structured Outputs 达到 100%，gpt-4-0613 不到 40%（[OpenAI](https://openai.com/index/introducing-structured-outputs-in-the-api/)）。
+
+这正是第 6 节约束解码的工程版本：格式问题交给解码阶段解决，比生成后再重试可靠。
+
+- 需要固定结构的输出，优先用约束解码，少靠 prompt 和重试
+- 格式有了保证，字段内容是否正确仍要另外验证
+
+### Manus：围绕 KV cache 设计上下文
+
+Manus 的联合创始人在 2025 年 7 月分享了他们的经验：agent 每一步都要把动作和观察追加进上下文，输入和输出的 token 比例平均约为 100:1，所以 KV cache 命中率是生产环境里最重要的指标。以 Claude Sonnet 为例，命中缓存的输入 token 每百万 0.30 美元，未命中的是 3 美元，差 10 倍。一个常见的错误是在 system prompt 开头放精确到秒的时间戳，一个 token 的变化就让后面的缓存全部失效（[Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)）。
+
+这对应第 5 节的 prefill 和 KV cache：agent 的成本主要花在反复处理很长的输入上。
+
+- 保持 prompt 前缀稳定，不在开头放会变的内容
+- 上下文只追加、不修改；JSON 序列化的键顺序要固定
+- 循环中途不要动态增删工具定义，工具定义在上下文前部，一改就让缓存失效
+
+### Chroma 的 Context Rot 研究：窗口越大，越不可靠
+
+2025 年 7 月，Chroma 测试了 18 个模型，包括 GPT-4.1、Claude 4、Gemini 2.5 和 Qwen3。实验保持任务难度不变，只改变输入长度，结果发现模型并不均匀地利用上下文：即使是简单任务，输入越长，表现越不稳定（[Chroma](https://research.trychroma.com/context-rot)）。
+
+这对应第 3 节的长上下文和第 6 节的 context rot：模型能可靠使用的长度，往往比标称的上下文窗口短。
+
+- 用自己的数据测模型在不同长度下的表现，再决定能塞多少内容
+- 用检索按需提供相关片段，少把整份材料直接放进上下文
