@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 402" width="760" height="402" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="402" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">2022 年跌得浅、回得快：两年收复，另外三次大熊市都要五年以上</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">标普 500 历次大熊市：峰谷跌幅与从高点到重回高点的时间（名义价格）</text>
+<line x1="80.0" y1="90.0" x2="80.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="80.0" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−0%</text>
+<line x1="173.3" y1="90.0" x2="173.3" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="173.3" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−10%</text>
+<line x1="266.7" y1="90.0" x2="266.7" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="266.7" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−20%</text>
+<line x1="360.0" y1="90.0" x2="360.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="360.0" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−30%</text>
+<line x1="453.3" y1="90.0" x2="453.3" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="453.3" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−40%</text>
+<line x1="546.7" y1="90.0" x2="546.7" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="546.7" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−50%</text>
+<line x1="640.0" y1="90.0" x2="640.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="640.0" y="338.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">−60%</text>
+<line x1="80.0" y1="320.0" x2="640.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="72.0" y="324.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0 年</text>
+<line x1="80.0" y1="262.5" x2="640.0" y2="262.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="72.0" y="266.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2 年</text>
+<line x1="80.0" y1="205.0" x2="640.0" y2="205.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="72.0" y="209.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4 年</text>
+<line x1="80.0" y1="147.5" x2="640.0" y2="147.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="72.0" y="151.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">6 年</text>
+<line x1="80.0" y1="90.0" x2="640.0" y2="90.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="72.0" y="94.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">8 年</text>
+<text x="360.0" y="360.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">峰谷跌幅</text>
+<text x="72.0" y="76.0" font-size="11.5" fill="#71717a" text-anchor="end" font-weight="400">收复用时</text>
+<circle cx="529.9" cy="104.4" r="6" fill="#b8b2a7"/>
+<text x="519.9" y="105.4" font-size="12" fill="#18181b" text-anchor="end" font-weight="400">1973–74 石油危机</text>
+<text x="519.9" y="120.4" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">−48.2% · 7.5 年</text>
+<circle cx="538.3" cy="113.0" r="6" fill="#b8b2a7"/>
+<text x="548.3" y="114.0" font-size="12" fill="#18181b" text-anchor="start" font-weight="400">2000–02 互联网泡沫</text>
+<text x="548.3" y="129.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">−49.1% · 7.2 年</text>
+<circle cx="610.1" cy="161.9" r="6" fill="#b8b2a7"/>
+<text x="620.1" y="162.9" font-size="12" fill="#18181b" text-anchor="start" font-weight="400">2007–09 金融危机</text>
+<text x="620.1" y="177.9" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">−56.8% · 5.5 年</text>
+<circle cx="397.3" cy="305.6" r="6" fill="#b8b2a7"/>
+<text x="407.3" y="306.6" font-size="12" fill="#18181b" text-anchor="start" font-weight="400">2020 新冠崩盘</text>
+<text x="407.3" y="321.6" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">−34% · 0.5 年</text>
+<circle cx="317.1" cy="262.5" r="7" fill="#2f5574"/>
+<text x="327.1" y="263.5" font-size="12" fill="#18181b" text-anchor="start" font-weight="600">2022 通胀加息熊市</text>
+<text x="327.1" y="278.5" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">−25.4% · 2.0 年</text>
+<text x="24.0" y="392.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">未画入：1929–32 年大萧条，它的跌幅和收复时间都远超这张图的范围。</text>
+</svg>

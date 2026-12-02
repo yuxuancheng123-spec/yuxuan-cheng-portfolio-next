@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteNav } from "@/components/site-nav";
-import { courses } from "@/data/notes";
+import { courseName, courses, entryCount } from "@/data/notes";
 import { getNotes } from "@/lib/notes";
 
 export const metadata: Metadata = {
   title: "Notes | Yuxuan Cheng",
-  description: "Lecture notes from courses I'm working through.",
+  description: "Lecture notes from courses I'm working through, and a writing series on economic crises.",
   alternates: { canonical: "/notes" },
 };
 
@@ -16,10 +16,10 @@ export default function NotesPage() {
       <SiteNav active="Notes" />
       <main className="yc-container flex-1 pt-12 sm:pt-16">
         <p className="yc-kicker">Notes</p>
-        <h1 className="yc-h1 mt-3">Course notes</h1>
+        <h1 className="yc-h1 mt-3">Notes</h1>
         <p className="yc-lead mt-3 max-w-[36rem]">
-          Lecture-by-lecture notes from courses I&apos;m working through, written to make the ideas
-          stick.
+          Lecture-by-lecture notes from courses I&apos;m working through, and a Chinese-language series on
+          economic crises and market crashes.
         </p>
 
         <div className="mt-10 divide-y divide-line border-y border-line">
@@ -37,11 +37,11 @@ export default function NotesPage() {
                   {course.term}
                 </p>
                 <div className="mt-1 sm:mt-0">
-                  <h2 className="font-serif text-lg text-ink group-hover:text-accent">
-                    {course.code}: {course.title}
+                  <h2 lang={course.lang} className="font-serif text-lg text-ink group-hover:text-accent">
+                    {courseName(course)}
                   </h2>
                   <p className="mt-2 text-xs uppercase tracking-wider text-subtle">
-                    {count ? `${count} lecture${count === 1 ? "" : "s"}` : "Notes coming soon"}
+                    {count ? entryCount(course, count) : "Notes coming soon"}
                   </p>
                 </div>
               </Link>

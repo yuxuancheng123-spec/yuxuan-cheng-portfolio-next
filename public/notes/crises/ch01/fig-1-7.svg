@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">一个利率变量，四条传导路径</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8a29e"/></marker></defs>
+<path d="M235 88.0H275" fill="none" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<path d="M485 88.0H525" fill="none" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<path d="M630 120V148H107M630 148H653" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<path d="M107 148V172" fill="none" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<path d="M289 148V172" fill="none" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<path d="M471 148V172" fill="none" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<path d="M653 148V172" fill="none" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<rect x="25.0" y="56.0" width="210.0" height="64.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="130.0" y="82.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">通胀失控</text>
+<text x="130.0" y="102.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">CPI 2022 年 6 月达 9.1%</text>
+<rect x="275.0" y="56.0" width="210.0" height="64.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="380.0" y="82.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">美联储急速加息</text>
+<text x="380.0" y="102.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">11 次加息，6 月起缩表</text>
+<rect x="525.0" y="56.0" width="210.0" height="64.0" rx="8" fill="#eef2f5" stroke="#2f5574" stroke-width="2"/>
+<text x="630.0" y="82.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">无风险利率飙升</text>
+<text x="630.0" y="102.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">10 年期美债：约 1.5% → 4.2%</text>
+<rect x="24.0" y="172.0" width="166.0" height="104.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="107.0" y="196.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">成长股估值压缩</text>
+<text x="107.0" y="218.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">远期市盈率 21.4 → 16.6</text>
+<text x="107.0" y="236.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">（2022 年 1 月至 5 月）</text>
+<text x="107.0" y="258.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">纳指峰谷 −36%</text>
+<rect x="206.0" y="172.0" width="166.0" height="104.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="289.0" y="196.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">加密去杠杆</text>
+<text x="289.0" y="218.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">Terra → Celsius → FTX</text>
+<text x="289.0" y="236.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">平台连环倒闭</text>
+<text x="289.0" y="258.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">比特币峰谷约 −77%</text>
+<rect x="388.0" y="172.0" width="166.0" height="104.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="471.0" y="196.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">英国养老金 LDI</text>
+<text x="471.0" y="218.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">国债暴跌触发追保</text>
+<text x="471.0" y="236.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">被迫抛售再压低价格</text>
+<text x="471.0" y="258.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">英国央行入场买债</text>
+<rect x="570.0" y="172.0" width="166.0" height="104.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="653.0" y="196.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">港股双重打击</text>
+<text x="653.0" y="218.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">加息 + 清零与监管</text>
+<text x="653.0" y="236.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">外资撤离</text>
+<text x="653.0" y="258.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">恒指峰谷 −53%</text>
+</svg>

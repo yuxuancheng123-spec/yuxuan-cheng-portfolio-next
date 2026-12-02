@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteNav } from "@/components/site-nav";
-import { courses, getCourse } from "@/data/notes";
+import { courseName, courses, entryLabel, getCourse } from "@/data/notes";
 import { getNotes } from "@/lib/notes";
 
 type CoursePageProps = { params: Promise<{ course: string }> };
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
   const course = getCourse((await params).course);
   if (!course) return {};
   return {
-    title: `${course.code}: ${course.title} — Notes | Yuxuan Cheng`,
+    title: `${courseName(course)} — Notes | Yuxuan Cheng`,
     description: course.description,
     alternates: { canonical: `/notes/${course.slug}` },
   };
@@ -38,19 +38,25 @@ export default async function CoursePage({ params }: CoursePageProps) {
         <p className="yc-kicker mt-6">
           {course.school} · {course.term}
         </p>
-        <h1 className="yc-h1 mt-2">
-          {course.code}: {course.title}
+        <h1 lang={course.lang} className="yc-h1 mt-2">
+          {courseName(course)}
         </h1>
-        <p className="yc-meta mt-3">
-          Instructors: {course.instructors} ·{" "}
-          <a href={course.url} target="_blank" rel="noopener noreferrer" className="yc-link">
-            Course site ↗
-          </a>
-        </p>
+        {course.instructors && course.url ? (
+          <p className="yc-meta mt-3">
+            Instructors: {course.instructors} ·{" "}
+            <a href={course.url} target="_blank" rel="noopener noreferrer" className="yc-link">
+              Course site ↗
+            </a>
+          </p>
+        ) : (
+          <p lang={course.lang} className="yc-lead mt-3 max-w-[36rem]">
+            {course.description}
+          </p>
+        )}
 
         <section aria-labelledby="lectures-heading" className="mt-12">
           <h2 id="lectures-heading" className="font-serif text-base uppercase tracking-wide text-muted">
-            Lectures
+            {course.unit === "chapter" ? "Chapters" : "Lectures"}
           </h2>
           {notes.length ? (
             <ol className="mt-6 divide-y divide-line border-y border-line">
@@ -60,11 +66,11 @@ export default async function CoursePage({ params }: CoursePageProps) {
                     href={`/notes/${course.slug}/${note.slug}`}
                     className="group block py-5 sm:grid sm:grid-cols-[7.5rem_1fr] sm:gap-6"
                   >
-                    <p className="pt-0.5 text-xs text-subtle">
-                      {note.lecture !== undefined ? `Lecture ${note.lecture}` : "Note"}
+                    <p lang={course.lang} className="pt-0.5 text-xs text-subtle">
+                      {entryLabel(course, note.lecture)}
                       {note.date ? <span className="block">{note.date}</span> : null}
                     </p>
-                    <div className="mt-1 sm:mt-0">
+                    <div lang={course.lang} className="mt-1 sm:mt-0">
                       <h3 className="font-serif text-base text-ink group-hover:text-accent">{note.title}</h3>
                       {note.summary ? <p className="yc-body mt-1">{note.summary}</p> : null}
                     </div>
@@ -73,7 +79,7 @@ export default async function CoursePage({ params }: CoursePageProps) {
               ))}
             </ol>
           ) : (
-            <p className="yc-body mt-6">The first lecture notes are on their way.</p>
+            <p className="yc-body mt-6">The first entries are on their way.</p>
           )}
         </section>
       </main>

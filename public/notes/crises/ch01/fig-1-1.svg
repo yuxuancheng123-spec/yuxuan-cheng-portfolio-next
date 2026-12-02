@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="372" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">标普 500：跌了 9 个月，又用了 15 个月爬回来</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">月均收盘价（点），2020 年 1 月至 2024 年 5 月；虚线为 2022 年 1 月 3 日的收盘纪录</text>
+<rect x="352.9" y="88.0" width="108.3" height="242.0" rx="0" fill="#f3efe8" stroke="none" stroke-width="1"/>
+<text x="407.1" y="320.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">熊市</text>
+<line x1="64.0" y1="289.7" x2="690.0" y2="289.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="293.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3,000</text>
+<line x1="64.0" y1="209.0" x2="690.0" y2="209.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="213.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4,000</text>
+<line x1="64.0" y1="128.3" x2="690.0" y2="128.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="132.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">5,000</text>
+<text x="64.0" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2020</text>
+<text x="208.5" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2021</text>
+<text x="352.9" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2022</text>
+<text x="497.4" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2023</text>
+<text x="641.8" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2024</text>
+<line x1="64.0" y1="144.7" x2="690.0" y2="144.7" stroke="#a8a29e" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="68.0" y="137.7" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2022-01-03 收盘纪录 4,796.56</text>
+<path d="M64.0 267.2L76.0 267.3L88.1 317.7L100.1 308.9L112.2 296.2L124.2 281.2L136.2 272.9L148.3 258.1L160.3 260.2L172.3 255.9L184.4 245.4L196.4 233.6L208.5 225.6L220.5 218.4L232.5 216.2L244.6 197.6L256.6 195.5L268.7 189.8L280.7 179.7L292.7 172.4L304.8 173.1L316.8 171.8L328.8 155.2L340.9 154.6L352.9 162.7L365.0 173.8L377.0 177.4L389.0 177.4L401.1 205.7L413.1 217.2L425.2 216.1L437.2 196.2L449.2 221.1L461.3 231.1L473.3 215.7L485.3 216.1L497.4 212.2L509.4 202.6L521.5 211.5L533.5 199.2L545.5 197.2L557.6 181.1L569.6 168.0L581.7 174.6L593.7 176.0L605.7 188.1L617.8 171.9L629.8 153.7L641.8 144.1L653.9 127.4L665.9 114.6L678.0 119.3L690.0 122.7" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="461.3" cy="231.1" r="4" fill="#2f5574"/>
+<text x="461.3" y="253.1" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2022 年月均低点 3,726（2022-10）</text>
+<circle cx="641.8" cy="144.1" r="4" fill="#2f5574"/>
+<text x="633.8" y="136.7" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="400">2024-01 月均回到纪录之上</text>
+</svg>

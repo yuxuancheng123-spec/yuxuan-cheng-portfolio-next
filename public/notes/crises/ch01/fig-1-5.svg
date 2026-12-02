@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="362" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">美联储每加一次息，香港基本利率就跟着加一次</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">金管局贴现窗基本利率与美联储目标区间上限，%，2022 年 3 月至 2023 年底</text>
+<line x1="56.0" y1="320.0" x2="690.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="324.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0%</text>
+<line x1="56.0" y1="241.3" x2="690.0" y2="241.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="245.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2%</text>
+<line x1="56.0" y1="162.7" x2="690.0" y2="162.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="166.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4%</text>
+<line x1="56.0" y1="84.0" x2="690.0" y2="84.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="88.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">6%</text>
+<text x="171.4" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2022年7月</text>
+<text x="345.6" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2023年1月</text>
+<text x="516.8" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2023年7月</text>
+<path d="M71.1 300.3H117.5L117.5 280.7H157.3L157.3 251.2H197.0L197.0 221.7H250.0L250.0 192.2H289.7L289.7 162.7H329.5L329.5 143.0H375.8L375.8 133.2H422.2L422.2 123.3H461.9L461.9 113.5H541.4L541.4 103.7H690.0" fill="none" stroke="#b8b2a7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.1 290.5H117.5L117.5 270.8H157.3L157.3 241.3H197.0L197.0 211.8H250.0L250.0 182.3H289.7L289.7 152.8H329.5L329.5 133.2H375.8L375.8 123.3H422.2L422.2 113.5H461.9L461.9 103.7H541.4L541.4 93.8H690.0" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="71.1" cy="290.5" r="3" fill="#2f5574"/>
+<circle cx="117.5" cy="270.8" r="3" fill="#2f5574"/>
+<circle cx="157.3" cy="241.3" r="3" fill="#2f5574"/>
+<circle cx="197.0" cy="211.8" r="3" fill="#2f5574"/>
+<circle cx="250.0" cy="182.3" r="3" fill="#2f5574"/>
+<circle cx="289.7" cy="152.8" r="3" fill="#2f5574"/>
+<circle cx="329.5" cy="133.2" r="3" fill="#2f5574"/>
+<circle cx="375.8" cy="123.3" r="3" fill="#2f5574"/>
+<circle cx="422.2" cy="113.5" r="3" fill="#2f5574"/>
+<circle cx="461.9" cy="103.7" r="3" fill="#2f5574"/>
+<circle cx="541.4" cy="93.8" r="3" fill="#2f5574"/>
+<text x="690.0" y="71.8" font-size="12" fill="#18181b" text-anchor="end" font-weight="600">香港基本利率</text>
+<text x="690.0" y="85.8" font-size="11" fill="#18181b" text-anchor="end" font-weight="400">5.75%</text>
+<text x="690.0" y="121.7" font-size="12" fill="#71717a" text-anchor="end" font-weight="400">美联储利率上限</text>
+<text x="690.0" y="135.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">5.5%</text>
+</svg>

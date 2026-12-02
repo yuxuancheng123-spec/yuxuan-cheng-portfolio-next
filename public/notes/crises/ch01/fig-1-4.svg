@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="362" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">10 年期美债收益率：不到一年从 1.5% 涨到接近 4%</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">月均收益率，%，2020 年 1 月至 2024 年 12 月</text>
+<line x1="56.0" y1="320.0" x2="690.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="324.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0%</text>
+<line x1="56.0" y1="272.8" x2="690.0" y2="272.8" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="276.8" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">1%</text>
+<line x1="56.0" y1="225.6" x2="690.0" y2="225.6" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="229.6" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2%</text>
+<line x1="56.0" y1="178.4" x2="690.0" y2="178.4" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="182.4" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3%</text>
+<line x1="56.0" y1="131.2" x2="690.0" y2="131.2" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="135.2" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4%</text>
+<line x1="56.0" y1="84.0" x2="690.0" y2="84.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="88.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">5%</text>
+<text x="56.0" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2020</text>
+<text x="184.9" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2021</text>
+<text x="313.9" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2022</text>
+<text x="442.8" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2023</text>
+<text x="571.8" y="340.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2024</text>
+<path d="M56.0 236.9L66.7 249.2L77.5 278.9L88.2 288.8L99.0 288.4L109.7 285.5L120.5 290.7L131.2 289.3L142.0 287.9L152.7 282.7L163.5 278.9L174.2 276.1L184.9 269.0L195.7 260.5L206.4 244.0L217.2 242.6L227.9 243.5L238.7 248.3L249.4 257.7L260.2 259.6L270.9 255.3L281.7 245.4L292.4 246.4L303.2 250.6L313.9 236.9L324.6 228.9L335.4 219.5L346.1 190.2L356.9 183.1L367.6 171.8L378.4 183.1L389.1 183.1L399.9 153.9L410.6 132.1L421.4 136.4L432.1 149.1L442.8 153.4L453.6 143.0L464.3 147.2L475.1 156.7L485.8 151.5L496.6 143.0L507.3 135.9L518.1 123.2L528.8 113.3L539.6 93.4L550.3 107.6L561.1 130.3L571.8 128.4L582.5 121.3L593.3 121.3L604.0 105.7L614.8 108.5L625.5 116.6L636.3 119.4L647.0 137.3L657.8 144.4L668.5 126.5L679.3 114.2L690.0 112.8" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="303.2" cy="250.6" r="4" fill="#2f5574"/>
+<text x="303.2" y="278.6" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2021-12 月均 1.47%</text>
+<circle cx="410.6" cy="132.1" r="4" fill="#2f5574"/>
+<text x="410.6" y="120.1" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2022-10 月均 3.98%</text>
+</svg>

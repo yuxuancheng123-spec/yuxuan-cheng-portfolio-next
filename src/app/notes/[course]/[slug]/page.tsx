@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteNav } from "@/components/site-nav";
-import { courses, getCourse } from "@/data/notes";
+import { courseName, courses, entryLabel, getCourse } from "@/data/notes";
 import { renderMarkdown, slugify } from "@/lib/markdown";
 import { getNote, getNotes } from "@/lib/notes";
 
@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: NotePageProps): Promise<Metad
   const note = getNote(courseSlug, slug);
   if (!course || !note) return {};
   return {
-    title: `${note.title} — ${course.code} Notes | Yuxuan Cheng`,
-    description: note.summary ?? `${course.code} lecture notes: ${note.title}`,
+    title: `${note.title} — ${course.code ?? course.title} | Yuxuan Cheng`,
+    description: note.summary ?? `${courseName(course)}: ${note.title}`,
     alternates: { canonical: `/notes/${course.slug}/${note.slug}` },
     openGraph: { title: note.title, type: "article", siteName: "Yuxuan Cheng" },
   };
@@ -43,13 +43,13 @@ export default async function NotePage({ params }: NotePageProps) {
     <>
       <SiteNav active="Notes" />
       <main className="yc-container flex-1 pt-8 sm:pt-10">
-        <article>
+        <article lang={course.lang}>
           <header>
             <Link href={`/notes/${course.slug}`} className="text-sm text-subtle hover:text-accent">
-              ← {course.code}: {course.title}
+              ← {courseName(course)}
             </Link>
             <p className="yc-kicker mt-6">
-              {note.lecture !== undefined ? `Lecture ${note.lecture}` : "Note"}
+              {entryLabel(course, note.lecture)}
               {note.date ? <span className="yc-meta normal-case tracking-normal"> · {note.date}</span> : null}
             </p>
             <h1 className="yc-h1 mt-2">
@@ -71,12 +71,12 @@ export default async function NotePage({ params }: NotePageProps) {
             </nav>
           ) : null}
 
-          <div className="yc-prose mt-10">{renderMarkdown(note.body)}</div>
+          <div className={`yc-prose mt-10 ${course.unit === "chapter" ? "is-plain" : ""}`}>{renderMarkdown(note.body)}</div>
         </article>
 
 
         {previous || next ? (
-          <nav aria-label="Adjacent lectures" className="mt-14 grid auto-rows-fr gap-3 border-t border-line pt-6 sm:grid-cols-2">
+          <nav aria-label="Adjacent entries" className="mt-14 grid auto-rows-fr gap-3 border-t border-line pt-6 sm:grid-cols-2">
             {previous ? (
               <Link href={`/notes/${course.slug}/${previous.slug}`} className="yc-card group">
                 <span className="yc-meta">← Previous</span>
@@ -99,7 +99,7 @@ export default async function NotePage({ params }: NotePageProps) {
         ) : null}
       </main>
       {sections.length >= 4 ? (
-        <nav aria-label="On this page" className="yc-side-toc">
+        <nav aria-label="On this page" lang={course.lang} className="yc-side-toc">
           <p className="yc-meta uppercase tracking-wide">On this page</p>
           <ol>
             {sections.map((title) => (

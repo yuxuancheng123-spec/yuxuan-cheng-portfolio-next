@@ -10,7 +10,7 @@ import {
   type LinkItem,
 } from "@/data/profile";
 import { ArrowUpRight } from "@/components/home/icons";
-import { courses } from "@/data/notes";
+import { courseName, courses, entryCount } from "@/data/notes";
 import { getNotes } from "@/lib/notes";
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
@@ -265,16 +265,16 @@ export function NotesSection() {
           return (
             <TimelineRow key={course.slug} period={course.term}>
               <h3 className="font-serif text-base leading-snug text-ink">
-                <Link href={`/notes/${course.slug}`} className="transition-colors hover:text-accent">
-                  {course.code}: {course.title}
+                <Link href={`/notes/${course.slug}`} lang={course.lang} className="transition-colors hover:text-accent">
+                  {courseName(course)}
                 </Link>
               </h3>
               <p className="mt-1 text-sm italic text-subtle">{course.school}</p>
               <p className="mt-2 text-sm leading-relaxed text-muted">
-                Lecture-by-lecture study notes on building agentic systems.{" "}
-                {count ? `${count} lecture${count === 1 ? "" : "s"} so far.` : "First notes coming soon."}
+                {course.blurb}{" "}
+                {count ? `${entryCount(course, count)} so far.` : "First entries coming soon."}
               </p>
-              <LinkRow links={[{ label: "Read notes", href: `/notes/${course.slug}` }]} />
+              <LinkRow links={[{ label: course.unit === "chapter" ? "Read the series" : "Read notes", href: `/notes/${course.slug}` }]} />
             </TimelineRow>
           );
         })}

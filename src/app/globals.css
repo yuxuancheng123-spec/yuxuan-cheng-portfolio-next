@@ -1262,3 +1262,19 @@ main {
 .yc-widget {
   background: #fff;
 }
+
+/* Writing series: plain reading page, no hover motion on figures or table rows. */
+.yc-prose.is-plain figure img,
+.yc-prose.is-plain figure:hover img {
+  transition: none;
+  transform: none;
+  box-shadow: none;
+}
+
+.yc-prose.is-plain tbody tr:hover {
+  background: transparent;
+}
+
+.yc-prose.is-plain figure {
+  margin-block: 1.8em;
+}
