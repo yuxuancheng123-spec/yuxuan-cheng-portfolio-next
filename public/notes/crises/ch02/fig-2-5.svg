@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="362" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">三个月里，美联储的资产负债表多了近 3 万亿美元</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">美联储总资产，万亿美元，每周三，2019 年 7 月至 2021 年底</text>
+<rect x="234.3" y="84.0" width="64.4" height="236.0" rx="0" fill="#f3efe8" stroke="none" stroke-width="1"/>
+<text x="266.5" y="310.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">+2.9 万亿</text>
+<line x1="56.0" y1="320.0" x2="700.0" y2="320.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="324.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3</text>
+<line x1="56.0" y1="241.3" x2="700.0" y2="241.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="245.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">5</text>
+<line x1="56.0" y1="162.7" x2="700.0" y2="162.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="166.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">7</text>
+<line x1="56.0" y1="84.0" x2="700.0" y2="84.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="88.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">9</text>
+<text x="56.0" y="338.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2019</text>
+<text x="184.8" y="338.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2020</text>
+<text x="447.4" y="338.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2021</text>
+<line x1="56.0" y1="261.0" x2="700.0" y2="261.0" stroke="#a8a29e" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="700.0" y="277.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2014 年 QE 结束时的高点约 4.5 万亿</text>
+<path d="M56.0 288.0L61.0 287.9L65.9 288.2L70.9 288.4L75.8 289.4L80.8 289.3L85.7 289.1L90.7 289.9L95.6 290.1L100.6 290.0L105.5 289.7L110.5 286.8L115.4 286.3L120.4 282.8L125.4 282.6L130.3 282.0L135.3 281.9L140.2 279.9L145.2 279.1L150.1 278.8L155.1 279.5L160.0 278.6L165.0 278.1L169.9 276.9L174.9 275.3L179.8 274.2L184.8 273.8L189.8 274.8L194.7 273.7L199.7 274.9L204.6 274.7L209.6 274.1L214.5 273.5L219.5 273.9L224.4 274.4L229.4 271.2L234.3 268.4L239.3 254.4L244.2 231.3L249.2 209.4L254.2 198.7L259.1 187.5L264.1 179.5L269.0 176.2L274.0 173.6L278.9 165.3L283.9 161.2L288.8 158.8L293.8 156.2L298.7 156.0L303.7 158.9L308.6 159.4L313.6 162.3L318.6 165.8L323.5 164.3L328.5 164.1L333.4 164.7L338.4 164.8L343.3 164.3L348.3 162.2L353.2 163.0L358.2 162.0L363.1 162.2L368.1 160.1L373.0 159.0L378.0 160.5L383.0 159.7L387.9 156.7L392.9 155.7L397.8 156.9L402.8 156.5L407.7 155.8L412.7 153.1L417.6 154.2L422.6 153.9L427.5 153.1L432.5 148.4L437.4 146.8L442.4 148.4L447.4 149.5L452.3 149.5L457.3 146.3L462.2 146.7L467.2 146.5L472.1 145.3L477.1 140.7L482.0 139.5L487.0 140.7L491.9 139.9L496.9 135.4L501.8 134.4L506.8 135.6L511.8 134.8L516.7 131.5L521.7 130.4L526.6 131.9L531.6 130.8L536.5 130.0L541.5 126.4L546.4 127.1L551.4 125.9L556.3 125.2L561.3 120.8L566.2 119.3L571.2 120.2L576.2 119.5L581.1 115.4L586.1 113.9L591.0 114.6L596.0 114.1L600.9 113.2L605.9 109.9L610.8 110.2L615.8 109.6L620.7 109.3L625.7 105.7L630.6 104.1L635.6 105.7L640.6 105.1L645.5 104.4L650.5 101.1L655.4 101.5L660.4 100.7L665.3 97.3L670.3 96.8L675.2 96.5L680.2 97.8L685.1 97.2L690.1 93.6L695.0 92.2L700.0 93.5" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="234.3" cy="268.4" r="4" fill="#2f5574"/>
+<text x="242.3" y="286.4" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">3 月 11 日 4.3 万亿</text>
+<circle cx="298.7" cy="156.0" r="4" fill="#2f5574"/>
+<text x="290.7" y="146.0" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="400">6 月 10 日 7.2 万亿</text>
+</svg>

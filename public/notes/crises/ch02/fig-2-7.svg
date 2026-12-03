@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">8 月股市回到疫情前，失业率却还是疫情前的两倍多</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">上：标普 500 月均收盘（点）；下：美国失业率（%，季节调整）；2020 年各月</text>
+<line x1="458.2" y1="76.0" x2="458.2" y2="384.0" stroke="#a8a29e" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="464.2" y="84.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">8 月</text>
+<line x1="70.0" y1="191.5" x2="680.0" y2="191.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="195.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2,600</text>
+<line x1="70.0" y1="157.7" x2="680.0" y2="157.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="161.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3,000</text>
+<line x1="70.0" y1="123.8" x2="680.0" y2="123.8" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="127.8" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3,400</text>
+<line x1="70.0" y1="380.0" x2="680.0" y2="380.0" stroke="#a8a29e" stroke-width="1"/>
+<text x="62.0" y="384.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0%</text>
+<line x1="70.0" y1="342.5" x2="680.0" y2="342.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="346.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">5%</text>
+<line x1="70.0" y1="305.0" x2="680.0" y2="305.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="309.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">10%</text>
+<line x1="70.0" y1="267.5" x2="680.0" y2="267.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="271.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">15%</text>
+<path d="M70.0 134.2L125.5 134.2L180.9 187.1L236.4 177.8L291.8 164.5L347.3 148.8L402.7 140.1L458.2 124.5L513.6 126.8L569.1 122.3L624.5 111.2L680.0 98.9" fill="none" stroke="#b8b2a7" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70.0 353.0L125.5 353.8L180.9 347.0L236.4 269.0L291.8 281.0L347.3 297.5L402.7 303.5L458.2 317.0L513.6 321.5L569.1 328.2L624.5 329.8L680.0 329.8" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="134.2" r="3.5" fill="#b8b2a7"/>
+<circle cx="70.0" cy="353.0" r="3.5" fill="#2f5574"/>
+<text x="70.0" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">1月</text>
+<circle cx="125.5" cy="134.2" r="3.5" fill="#b8b2a7"/>
+<circle cx="125.5" cy="353.8" r="3.5" fill="#2f5574"/>
+<text x="125.5" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2月</text>
+<circle cx="180.9" cy="187.1" r="3.5" fill="#b8b2a7"/>
+<circle cx="180.9" cy="347.0" r="3.5" fill="#2f5574"/>
+<text x="180.9" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">3月</text>
+<circle cx="236.4" cy="177.8" r="3.5" fill="#b8b2a7"/>
+<circle cx="236.4" cy="269.0" r="3.5" fill="#2f5574"/>
+<text x="236.4" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">4月</text>
+<circle cx="291.8" cy="164.5" r="3.5" fill="#b8b2a7"/>
+<circle cx="291.8" cy="281.0" r="3.5" fill="#2f5574"/>
+<text x="291.8" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">5月</text>
+<circle cx="347.3" cy="148.8" r="3.5" fill="#b8b2a7"/>
+<circle cx="347.3" cy="297.5" r="3.5" fill="#2f5574"/>
+<text x="347.3" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">6月</text>
+<circle cx="402.7" cy="140.1" r="3.5" fill="#b8b2a7"/>
+<circle cx="402.7" cy="303.5" r="3.5" fill="#2f5574"/>
+<text x="402.7" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">7月</text>
+<circle cx="458.2" cy="124.5" r="3.5" fill="#b8b2a7"/>
+<circle cx="458.2" cy="317.0" r="3.5" fill="#2f5574"/>
+<text x="458.2" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">8月</text>
+<circle cx="513.6" cy="126.8" r="3.5" fill="#b8b2a7"/>
+<circle cx="513.6" cy="321.5" r="3.5" fill="#2f5574"/>
+<text x="513.6" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">9月</text>
+<circle cx="569.1" cy="122.3" r="3.5" fill="#b8b2a7"/>
+<circle cx="569.1" cy="328.2" r="3.5" fill="#2f5574"/>
+<text x="569.1" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">10月</text>
+<circle cx="624.5" cy="111.2" r="3.5" fill="#b8b2a7"/>
+<circle cx="624.5" cy="329.8" r="3.5" fill="#2f5574"/>
+<text x="624.5" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">11月</text>
+<circle cx="680.0" cy="98.9" r="3.5" fill="#b8b2a7"/>
+<circle cx="680.0" cy="329.8" r="3.5" fill="#2f5574"/>
+<text x="680.0" y="404.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">12月</text>
+<text x="688.0" y="102.9" font-size="11.5" fill="#71717a" text-anchor="start" font-weight="400">标普 500</text>
+<text x="688.0" y="333.8" font-size="11.5" fill="#2f5574" text-anchor="start" font-weight="400">失业率</text>
+<text x="125.5" y="124.2" font-size="11" fill="#18181b" text-anchor="middle" font-weight="400">3,277</text>
+<text x="450.2" y="114.5" font-size="11" fill="#18181b" text-anchor="end" font-weight="400">3,392</text>
+<text x="125.5" y="343.8" font-size="11" fill="#18181b" text-anchor="middle" font-weight="400">3.5%</text>
+<text x="466.2" y="309.0" font-size="11" fill="#18181b" text-anchor="start" font-weight="600">8.4%</text>
+</svg>

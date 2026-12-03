@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="372" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">33 天跌掉三分之一，148 天涨回前高</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">标普 500 每日收盘价（点），2020 年 1 月至 8 月；虚线为 2 月 19 日的收盘纪录</text>
+<rect x="185.9" y="84.0" width="87.6" height="246.0" rx="0" fill="#f3efe8" stroke="none" stroke-width="1"/>
+<line x1="64.0" y1="313.6" x2="700.0" y2="313.6" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="317.6" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2,200</text>
+<line x1="64.0" y1="248.0" x2="700.0" y2="248.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="252.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2,600</text>
+<line x1="64.0" y1="182.4" x2="700.0" y2="182.4" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="186.4" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3,000</text>
+<line x1="64.0" y1="116.8" x2="700.0" y2="116.8" stroke="#ebe6de" stroke-width="1"/>
+<text x="56.0" y="120.8" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3,400</text>
+<text x="64.0" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">1 月</text>
+<text x="144.0" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2 月</text>
+<text x="216.3" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">3 月</text>
+<text x="300.1" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">4 月</text>
+<text x="380.1" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">5 月</text>
+<text x="456.3" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">6 月</text>
+<text x="540.0" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">7 月</text>
+<text x="623.8" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">8 月</text>
+<line x1="185.9" y1="119.1" x2="700.0" y2="119.1" stroke="#a8a29e" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M64.0 140.1L67.8 143.9L71.6 142.0L75.4 143.5L79.2 140.9L83.0 137.3L86.9 138.9L90.7 135.1L94.5 136.0L98.3 135.0L102.1 130.4L105.9 128.3L109.7 129.8L113.5 129.6L117.3 129.0L121.1 133.9L124.9 142.4L128.7 137.1L132.6 137.6L136.4 135.9L140.2 145.4L144.0 141.6L147.8 133.6L151.6 127.5L155.4 125.7L159.2 128.7L163.0 124.7L166.8 123.7L170.6 120.2L174.4 121.1L178.3 120.1L182.1 121.7L185.9 119.1L189.7 121.2L193.5 127.0L197.3 145.4L201.1 161.4L204.9 163.3L208.7 185.9L212.5 189.9L216.3 167.6L220.1 181.8L224.0 161.1L227.8 178.5L231.6 186.9L235.4 224.0L239.2 201.7L243.0 224.8L246.8 267.6L250.6 229.8L254.4 283.1L258.2 259.6L262.0 281.1L265.8 279.3L269.7 296.4L273.5 307.5L277.3 273.0L281.1 268.4L284.9 243.1L288.7 257.6L292.5 243.6L296.3 250.5L300.1 269.2L303.9 260.0L307.7 266.3L311.5 237.6L315.4 238.3L319.2 223.4L323.0 216.9L326.8 221.5L330.6 207.6L334.4 217.9L338.2 215.3L342.0 203.0L345.8 211.4L349.6 225.6L353.4 215.3L357.2 215.6L361.1 209.2L364.9 202.3L368.7 204.8L372.5 192.3L376.3 196.8L380.1 210.2L383.9 208.2L387.7 204.0L391.5 207.3L395.3 201.9L399.1 193.9L402.9 193.8L406.8 203.7L410.6 211.9L414.4 206.6L418.2 204.8L422.0 190.0L425.8 195.0L429.6 187.1L433.4 190.8L437.2 189.7L441.0 183.7L444.8 176.5L448.6 177.5L452.5 175.1L456.3 173.3L460.1 169.1L463.9 162.2L467.7 164.0L471.5 150.6L475.3 144.3L479.1 148.4L482.9 151.2L486.7 182.1L490.5 175.6L494.3 171.5L498.2 161.9L502.0 163.8L505.8 163.5L509.6 166.4L513.4 163.1L517.2 160.9L521.0 174.1L524.8 168.7L528.6 180.9L532.4 173.7L536.2 166.0L540.0 163.4L543.9 161.1L547.7 152.9L551.5 158.6L555.3 154.5L559.1 157.5L562.9 152.1L566.7 156.9L570.5 150.0L574.3 145.2L578.1 147.0L581.9 145.5L585.7 141.1L589.6 140.2L593.4 137.1L597.2 143.8L601.0 147.0L604.8 143.1L608.6 146.6L612.4 140.0L616.2 142.0L620.0 137.9L623.8 134.1L627.6 132.1L631.4 128.6L635.3 125.1L639.1 124.8L642.9 123.3L646.7 127.7L650.5 120.0L654.3 121.2L658.1 121.3L661.9 119.8L665.7 118.5L669.5 120.9L673.3 119.2L677.1 117.3L681.0 111.7L684.8 109.6L688.6 103.9L692.4 102.9L696.2 99.1L700.0 100.3" fill="none" stroke="#2f5574" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="229.7" y="320.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">下跌 33 天</text>
+<text x="469.6" y="320.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">反弹 148 天回到前高</text>
+<text x="177.9" y="111.1" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="400">2 月 19 日 前高 3,386.15</text>
+<circle cx="273.5" cy="307.5" r="4" fill="#2f5574"/>
+<text x="283.5" y="311.5" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">3 月 23 日 2,237.40（−33.9%）</text>
+<circle cx="665.7" cy="118.5" r="4" fill="#2f5574"/>
+<text x="657.7" y="111.1" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="400">8 月 18 日 收盘 3,389.78，回到前高</text>
+</svg>

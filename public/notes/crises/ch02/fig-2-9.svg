@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">一条线串起 2020：停摆、抢现金、兜底、通胀</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">上一行是下跌的链条，下一行是救市和它的代价（从右往左读）</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8a29e"/></marker></defs>
+<line x1="180" y1="107.0" x2="212" y2="107.0" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="370" y1="107.0" x2="402" y2="107.0" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="560" y1="107.0" x2="592" y2="107.0" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="672.0" y1="140" x2="672.0" y2="208" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="594" y1="243.0" x2="562" y2="243.0" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="404" y1="243.0" x2="372" y2="243.0" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="214" y1="243.0" x2="182" y2="243.0" stroke="#a8a29e" stroke-width="1.25" marker-end="url(#arr)"/>
+<rect x="24.0" y="74.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="102.0" y="102.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">病毒扩散</text>
+<text x="102.0" y="122.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">封城、停工、停航</text>
+<rect x="214.0" y="74.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="292.0" y="102.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">收入断流</text>
+<text x="292.0" y="122.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">一周 600 万人申请失业金</text>
+<rect x="404.0" y="74.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="482.0" y="102.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">所有人抢现金</text>
+<text x="482.0" y="122.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">连美债都被抛售</text>
+<rect x="594.0" y="74.0" width="156.0" height="66.0" rx="8" fill="#eef2f5" stroke="#2f5574" stroke-width="2"/>
+<text x="672.0" y="102.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">股、债、油一起跌</text>
+<text x="672.0" y="122.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">标普 33 天跌 33.9%</text>
+<rect x="594.0" y="210.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="672.0" y="238.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">央行与政府兜底</text>
+<text x="672.0" y="258.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">无限量买债 + 2.2 万亿</text>
+<rect x="404.0" y="210.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="482.0" y="238.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">现金荒解除</text>
+<text x="482.0" y="258.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">资产价格先修复</text>
+<rect x="214.0" y="210.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="292.0" y="238.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">股市和就业脱节</text>
+<text x="292.0" y="258.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">标普新高，失业率 8.4%</text>
+<rect x="24.0" y="210.0" width="156.0" height="66.0" rx="8" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="102.0" y="238.0" font-size="13" fill="#18181b" text-anchor="middle" font-weight="600">钱太多的后果</text>
+<text x="102.0" y="258.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2021—2022 年通胀（第一章）</text>
+</svg>

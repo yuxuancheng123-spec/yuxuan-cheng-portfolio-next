@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="372" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">恐慌指数 3 月 16 日收在 82.69，超过了 2008 年金融危机的纪录</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">VIX 波动率指数每日收盘，2020 年 1 月至 6 月</text>
+<line x1="56.0" y1="330.0" x2="700.0" y2="330.0" stroke="#a8a29e" stroke-width="1"/>
+<text x="48.0" y="334.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0</text>
+<line x1="56.0" y1="275.3" x2="700.0" y2="275.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="279.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">20</text>
+<line x1="56.0" y1="220.7" x2="700.0" y2="220.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="224.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">40</text>
+<line x1="56.0" y1="166.0" x2="700.0" y2="166.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="170.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">60</text>
+<line x1="56.0" y1="111.3" x2="700.0" y2="111.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="48.0" y="115.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">80</text>
+<text x="56.0" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">1 月</text>
+<text x="165.1" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2 月</text>
+<text x="263.7" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">3 月</text>
+<text x="378.0" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">4 月</text>
+<text x="487.1" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">5 月</text>
+<text x="590.9" y="348.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">6 月</text>
+<line x1="56.0" y1="109.0" x2="700.0" y2="109.0" stroke="#a8a29e" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="700.0" y="103.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2008 年 11 月 20 日收盘纪录 80.86</text>
+<line x1="56.0" y1="276.7" x2="700.0" y2="276.7" stroke="#a8a29e" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="700.0" y="270.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">长期均值约 19.5</text>
+<path d="M56.0 295.9L61.2 291.7L66.4 292.1L71.6 292.3L76.8 293.2L82.0 295.7L87.2 295.7L92.4 296.3L97.5 296.1L102.7 296.1L107.9 296.3L113.1 296.9L118.3 294.9L123.5 294.7L128.7 294.5L133.9 290.2L139.1 280.2L144.3 285.5L149.5 285.2L154.7 287.7L159.9 278.5L165.1 280.9L170.3 286.1L175.5 288.6L180.6 289.1L185.8 287.7L191.0 288.9L196.2 288.5L201.4 292.4L206.6 291.3L211.8 292.6L217.0 289.5L222.2 290.7L227.4 287.5L232.6 283.3L237.8 261.6L243.0 253.9L248.2 254.7L253.4 223.0L258.5 220.4L263.7 238.7L268.9 229.4L274.1 242.6L279.3 221.7L284.5 215.4L289.7 181.1L294.9 200.7L300.1 182.7L305.3 123.7L310.5 171.9L315.7 104.0L320.9 122.5L326.1 121.0L331.3 133.2L336.5 149.5L341.6 161.7L346.8 161.4L352.0 155.2L357.2 163.3L362.4 150.9L367.6 174.0L372.8 183.7L378.0 174.0L383.2 190.8L388.4 202.1L393.6 206.3L398.8 202.4L404.0 211.5L409.2 216.1L414.4 217.5L419.5 226.8L424.7 218.4L429.9 220.4L435.1 225.7L440.3 210.2L445.5 205.9L450.7 215.3L455.9 216.9L461.1 231.8L466.3 239.0L471.5 238.2L476.7 244.6L481.9 236.7L487.1 228.3L492.3 231.7L497.5 238.1L502.6 236.7L507.8 244.1L513.0 253.5L518.2 254.6L523.4 239.7L528.6 233.6L533.8 240.9L539.0 242.8L544.2 249.9L549.4 246.6L554.6 253.5L559.8 249.3L565.0 253.0L570.2 253.4L575.4 254.5L580.5 251.9L585.7 254.8L590.9 252.8L596.1 256.6L601.3 259.9L606.5 259.5L611.7 263.0L616.9 259.5L622.1 254.6L627.3 254.6L632.5 218.5L637.7 231.4L642.9 236.0L648.1 238.0L653.3 238.5L658.5 240.0L663.6 234.0L668.8 243.2L674.0 244.3L679.2 237.5L684.4 241.9L689.6 235.1L694.8 243.1L700.0 246.8" fill="none" stroke="#2f5574" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="315.7" cy="104.0" r="4" fill="#2f5574"/>
+<text x="305.7" y="94.0" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="600">3 月 16 日 82.69</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">3 月 9 日到 18 日，股票在跌，美债也在跌</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">上：标普 500 收盘（点）；下：10 年期美债收益率（%）。收益率往上走 = 债券价格在跌</text>
+<rect x="306.1" y="80.0" width="68.9" height="300.0" rx="0" fill="#f3efe8" stroke="none" stroke-width="1"/>
+<line x1="70.0" y1="184.3" x2="670.0" y2="184.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="188.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2,400</text>
+<line x1="70.0" y1="150.0" x2="670.0" y2="150.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="154.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2,800</text>
+<line x1="70.0" y1="115.7" x2="670.0" y2="115.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="119.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3,200</text>
+<line x1="70.0" y1="371.4" x2="670.0" y2="371.4" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="375.4" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0.5%</text>
+<line x1="70.0" y1="328.6" x2="670.0" y2="328.6" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="332.6" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">1.0%</text>
+<line x1="70.0" y1="285.7" x2="670.0" y2="285.7" stroke="#ebe6de" stroke-width="1"/>
+<text x="62.0" y="289.7" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">1.5%</text>
+<path d="M70.0 111.5L79.8 107.3L89.7 104.2L99.5 103.2L109.3 104.8L119.2 102.7L129.0 102.2L138.9 100.3L148.7 100.8L158.5 100.3L168.4 101.1L178.2 99.8L188.0 100.9L197.9 103.9L207.7 113.5L217.5 121.9L227.4 122.9L237.2 134.7L247.0 136.8L256.9 125.1L266.7 132.6L276.6 121.7L286.4 130.8L296.2 135.2L306.1 154.6L315.9 143.0L325.7 155.0L335.6 177.4L345.4 157.6L355.2 185.5L365.1 173.2L374.9 184.4L384.8 183.5L394.6 192.4L404.4 198.2L414.3 180.2L424.1 177.8L433.9 164.6L443.8 172.2L453.6 164.9L463.4 168.5L473.3 178.2L483.1 173.4L493.0 176.7L502.8 161.7L512.6 162.1L522.5 154.3L532.3 150.9L542.1 153.3L552.0 146.1L561.8 151.4L571.6 150.0L581.5 143.6L591.3 148.0L601.1 155.4L611.0 150.1L620.8 150.2L630.7 146.9L640.5 143.3L650.3 144.6L660.2 138.0L670.0 140.4" fill="none" stroke="#b8b2a7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70.0 282.3L79.8 276.3L89.7 272.0L99.5 272.9L109.3 278.0L119.2 280.6L129.0 278.0L138.9 275.4L148.7 276.3L158.5 278.0L168.4 281.4L178.2 280.6L188.0 284.0L197.9 289.1L207.7 296.0L217.5 300.3L227.4 300.3L237.2 302.9L247.0 317.4L256.9 320.0L266.7 326.9L276.6 326.9L286.4 335.4L296.2 350.9L306.1 368.0L315.9 349.1L325.7 344.0L335.6 338.9L345.4 333.7L355.2 351.7L365.1 326.9L374.9 313.1L384.8 318.3L394.6 335.4L404.4 349.1L414.3 342.3L424.1 338.9L433.9 343.1L443.8 352.6L453.6 354.3L463.4 354.3L473.3 361.1L483.1 360.3L493.0 361.1L502.8 356.9L512.6 350.0L522.5 348.3L532.3 351.7L542.1 349.1L552.0 349.1L561.8 360.3L571.6 362.0L581.5 358.6L591.3 360.3L601.1 364.6L611.0 360.3L620.8 362.0L630.7 362.9L640.5 356.9L650.3 361.1L660.2 360.3L670.0 359.4" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="676.0" y="144.4" font-size="11.5" fill="#71717a" text-anchor="start" font-weight="400">标普 500</text>
+<text x="676.0" y="363.4" font-size="11.5" fill="#2f5574" text-anchor="start" font-weight="400">10 年期美债</text>
+<text x="340.5" y="96.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">股票 −12.7%</text>
+<text x="340.5" y="262.0" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="600">收益率 +0.64 个百分点</text>
+<circle cx="306.1" cy="368.0" r="3.5" fill="#2f5574"/>
+<circle cx="374.9" cy="313.1" r="3.5" fill="#2f5574"/>
+<text x="300.1" y="372.0" font-size="11" fill="#18181b" text-anchor="end" font-weight="400">0.54%</text>
+<text x="380.9" y="309.1" font-size="11" fill="#18181b" text-anchor="start" font-weight="400">1.18%</text>
+<text x="70.0" y="402.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">2 月</text>
+<text x="256.9" y="402.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">3 月</text>
+<text x="473.3" y="402.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">4 月</text>
+</svg>
