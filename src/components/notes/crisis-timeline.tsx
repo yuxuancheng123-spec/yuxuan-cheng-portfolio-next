@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** Crises covered or planned in the series, placed on a 1920s–2020s axis. */
+/** Crises covered or planned in the series, in time order. */
 const crises = [
   { year: 1929, span: "1929—32", name: "大萧条" },
   { year: 1973, span: "1973—74", name: "石油危机" },
@@ -12,10 +12,8 @@ const crises = [
   { year: 2022, span: "2021—22", name: "通胀与加息", slug: "zero-rate-bill" },
 ];
 
-const START = 1925;
-const END = 2027;
-const decades = Array.from({ length: 11 }, (_, i) => 1930 + i * 10);
-const pos = (year: number) => `${((year - START) / (END - START)) * 100}%`;
+// Stops are evenly spaced in time order: the gaps between crises vary too much for a to-scale axis.
+const pos = (i: number) => `${((i + 0.5) / crises.length) * 100}%`;
 
 type Props = {
   courseSlug: string;
@@ -31,14 +29,8 @@ export function CrisisTimeline({ courseSlug, chapters }: Props) {
       </h2>
       <p className="mt-2 text-xs text-subtle sm:hidden">左右滑动查看完整时间轴</p>
       <div className="mt-4 overflow-x-auto pb-2">
-        <ol className="relative h-44 min-w-[760px]">
+        <ol className="relative h-40 min-w-[600px]">
           <li aria-hidden className="absolute inset-x-0 top-[76px] h-px bg-line" />
-          {decades.map((d) => (
-            <li key={d} aria-hidden className="absolute top-[72px] -translate-x-1/2" style={{ left: pos(d) }}>
-              <span className="block h-2 w-px bg-line" />
-              <span className="absolute left-1/2 top-[88px] -translate-x-1/2 text-[11px] text-subtle">{d}</span>
-            </li>
-          ))}
           {crises.map((c, i) => {
             const above = i % 2 === 0;
             const n = c.slug && c.slug in chapters ? chapters[c.slug] : undefined;
@@ -66,7 +58,7 @@ export function CrisisTimeline({ courseSlug, chapters }: Props) {
               />
             );
             return (
-              <li key={c.year} className="absolute top-[76px] h-0 -translate-x-1/2" style={{ left: pos(c.year) }}>
+              <li key={c.year} className="absolute top-[76px] h-0 -translate-x-1/2" style={{ left: pos(i) }}>
                 {live ? (
                   <Link href={`/notes/${courseSlug}/${c.slug}`} className="group relative block h-0 w-0">
                     {dot}
