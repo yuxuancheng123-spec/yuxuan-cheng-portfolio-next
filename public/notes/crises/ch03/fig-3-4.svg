@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="380" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">房价六年半涨了八成多，随后跌掉四分之一</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">标普/凯斯-席勒美国全国房价指数，未季调，2000 年 1 月 = 100；每年取 1 月和 7 月</text>
+<line x1="60.0" y1="290.0" x2="700.0" y2="290.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="294.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">100</text>
+<line x1="60.0" y1="190.0" x2="700.0" y2="190.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="194.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">150</text>
+<line x1="60.0" y1="90.0" x2="700.0" y2="90.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="94.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">200</text>
+<text x="60.0" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">1998</text>
+<text x="129.2" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2000</text>
+<text x="198.4" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2002</text>
+<text x="267.6" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2004</text>
+<text x="336.8" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2006</text>
+<text x="405.9" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2008</text>
+<text x="475.1" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2010</text>
+<text x="544.3" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2012</text>
+<text x="613.5" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2014</text>
+<text x="682.7" y="350.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2016</text>
+<path d="M60.0 315.7L77.3 308.3L94.6 304.6L111.9 295.6L129.2 290.0L146.5 278.6L163.8 271.6L181.1 261.5L198.4 257.1L215.7 242.6L233.0 234.7L250.3 220.7L267.6 208.6L284.9 185.3L302.2 169.7L319.5 141.8L336.8 128.3L354.1 120.8L371.4 124.6L388.6 128.0L405.9 147.8L423.2 158.6L440.5 191.3L457.8 188.5L475.1 200.0L492.4 194.9L509.7 211.9L527.0 205.3L544.3 221.7L561.6 201.5L578.9 201.4L596.2 173.5L613.5 171.3L630.8 155.8L648.1 157.5L665.4 141.1L682.7 140.0L700.0 124.0" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="129.2" cy="290.0" r="3.5" fill="#a8a29e"/>
+<text x="137.2" y="308.0" font-size="11" fill="#71717a" text-anchor="start" font-weight="400">基准 100</text>
+<circle cx="354.1" cy="120.8" r="4" fill="#2f5574"/>
+<text x="354.1" y="108.8" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2006 年 7 月 185（比 2000 年初高 85%）</text>
+<circle cx="544.3" cy="221.7" r="4" fill="#2f5574"/>
+<text x="544.3" y="243.7" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2012 年 1 月 134（比高点低 27%）</text>
+</svg>

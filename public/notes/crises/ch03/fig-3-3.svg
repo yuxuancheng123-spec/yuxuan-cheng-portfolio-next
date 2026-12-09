@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">2003 年利率降到 1%，三年后又加回 5.25%</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">美国联邦基金有效利率，季度平均（%），1999—2016 年</text>
+<line x1="60.0" y1="310.0" x2="700.0" y2="310.0" stroke="#a8a29e" stroke-width="1"/>
+<text x="52.0" y="314.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0%</text>
+<line x1="60.0" y1="247.1" x2="700.0" y2="247.1" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="251.1" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2%</text>
+<line x1="60.0" y1="184.3" x2="700.0" y2="184.3" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="188.3" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4%</text>
+<line x1="60.0" y1="121.4" x2="700.0" y2="121.4" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="125.4" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">6%</text>
+<text x="96.1" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2000</text>
+<text x="168.2" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2002</text>
+<text x="240.3" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2004</text>
+<text x="312.4" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2006</text>
+<text x="384.5" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2008</text>
+<text x="456.6" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2010</text>
+<text x="528.7" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2012</text>
+<text x="600.8" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2014</text>
+<text x="673.0" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2016</text>
+<path d="M60.0 161.3L69.0 160.7L78.0 150.0L87.0 143.1L96.1 131.5L105.1 112.9L114.1 105.1L123.1 106.7L132.1 134.3L141.1 173.9L150.1 200.0L159.2 243.1L168.2 255.6L177.2 255.0L186.2 255.3L195.2 264.7L204.2 270.7L213.2 270.7L222.3 277.9L231.3 278.6L240.3 278.6L249.3 278.3L258.3 265.1L267.3 248.7L276.3 232.4L285.4 217.6L294.4 201.3L303.4 184.9L312.4 169.8L321.4 155.7L330.4 145.0L339.4 145.0L348.5 144.7L357.5 145.0L366.5 150.7L375.5 168.6L384.5 210.1L393.5 244.3L402.5 249.0L411.5 294.0L420.6 304.3L429.6 304.3L438.6 305.0L447.6 306.2L456.6 305.9L465.6 304.0L474.6 304.0L483.7 304.0L492.7 305.0L501.7 307.2L510.7 307.5L519.7 307.8L528.7 306.9L537.7 305.3L546.8 305.6L555.8 305.0L564.8 305.6L573.8 306.2L582.8 307.5L591.8 307.2L600.8 307.8L609.9 307.2L618.9 307.2L627.9 306.9L636.9 306.5L645.9 306.2L654.9 305.6L663.9 305.0L673.0 298.7L682.0 298.4L691.0 297.4L700.0 295.9" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="231.3" cy="278.6" r="4" fill="#2f5574"/>
+<text x="231.3" y="298.6" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2003 年降到 1.00%</text>
+<circle cx="348.5" cy="144.7" r="4" fill="#2f5574"/>
+<text x="348.5" y="132.7" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2007 年初 5.26%</text>
+<text x="528.7" y="298.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">2009—2015 年几乎为零</text>
+</svg>

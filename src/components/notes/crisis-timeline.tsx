@@ -7,7 +7,7 @@ const crises = [
   { year: 1987, span: "1987", name: "黑色星期一" },
   { year: 1997, span: "1997—98", name: "亚洲金融危机" },
   { year: 2000, span: "2000—02", name: "互联网泡沫" },
-  { year: 2008, span: "2007—09", name: "全球金融危机" },
+  { year: 2008, span: "2007—09", name: "全球金融危机", slug: "house-ledger" },
   { year: 2020, span: "2020", name: "新冠疫情", slug: "thirty-three-days" },
   { year: 2022, span: "2021—22", name: "通胀与加息", slug: "zero-rate-bill" },
 ];

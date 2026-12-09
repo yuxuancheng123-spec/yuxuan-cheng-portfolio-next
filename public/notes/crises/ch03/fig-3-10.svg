@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">次贷只是导火索，把它放大成全球危机的是杠杆和证券化</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">2008 年金融危机的四层原因，从上到下依次传导</text>
+<text x="24.0" y="116.0" font-size="14" fill="#18181b" text-anchor="start" font-weight="600">土壤</text>
+<rect x="136.0" y="80.0" width="600.0" height="62.0" rx="8" fill="#f3efe8" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="152.0" y="106.0" font-size="12.5" fill="#18181b" text-anchor="start" font-weight="400">长期低利率，全球资金寻找收益</text>
+<text x="152.0" y="127.0" font-size="12.5" fill="#3f3f46" text-anchor="start" font-weight="400">监管跟不上金融创新，“房价只涨不跌”的信念</text>
+<path d="M436 146V164m-5 -7l5 7l5 -7" fill="none" stroke="#a8a29e" stroke-width="1.5"/>
+<text x="24.0" y="204.0" font-size="14" fill="#18181b" text-anchor="start" font-weight="600">导火索</text>
+<rect x="136.0" y="168.0" width="600.0" height="62.0" rx="8" fill="#f3efe8" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="152.0" y="194.0" font-size="12.5" fill="#18181b" text-anchor="start" font-weight="400">次贷大量放给还不起的人</text>
+<text x="152.0" y="215.0" font-size="12.5" fill="#3f3f46" text-anchor="start" font-weight="400">房价 2006 年见顶，诱饵利率到期，违约上升</text>
+<path d="M436 234V252m-5 -7l5 7l5 -7" fill="none" stroke="#a8a29e" stroke-width="1.5"/>
+<text x="24.0" y="292.0" font-size="14" fill="#2f5574" text-anchor="start" font-weight="600">放大器</text>
+<rect x="136.0" y="256.0" width="600.0" height="62.0" rx="8" fill="#e8eef3" stroke="#2f5574" stroke-width="1.25"/>
+<text x="152.0" y="282.0" font-size="12.5" fill="#18181b" text-anchor="start" font-weight="400">证券化把风险分散到全世界，又藏得看不见</text>
+<text x="152.0" y="303.0" font-size="12.5" fill="#3f3f46" text-anchor="start" font-weight="400">30 倍以上的杠杆 + 隔夜借款 + CDS 把大机构绑在一起</text>
+<path d="M436 322V340m-5 -7l5 7l5 -7" fill="none" stroke="#a8a29e" stroke-width="1.5"/>
+<text x="24.0" y="380.0" font-size="14" fill="#18181b" text-anchor="start" font-weight="600">结果</text>
+<rect x="136.0" y="344.0" width="600.0" height="62.0" rx="8" fill="#f3efe8" stroke="#a8a29e" stroke-width="1.25"/>
+<text x="152.0" y="370.0" font-size="12.5" fill="#18181b" text-anchor="start" font-weight="400">信贷冻结，全球股市暴跌</text>
+<text x="152.0" y="391.0" font-size="12.5" fill="#3f3f46" text-anchor="start" font-weight="400">家庭和银行都要花好几年修复账本</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">失业率翻了一倍多，六年后才回到 5%</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">美国失业率（季调，%），2006—2015 年月度；浅色为官方认定的衰退期</text>
+<rect x="183.7" y="90.0" width="96.8" height="220.0" rx="0" fill="#f3efe8" stroke="none" stroke-width="1"/>
+<text x="232.1" y="300.0" font-size="11.5" fill="#71717a" text-anchor="middle" font-weight="400">衰退</text>
+<line x1="60.0" y1="282.5" x2="700.0" y2="282.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="286.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4%</text>
+<line x1="60.0" y1="227.5" x2="700.0" y2="227.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="231.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">6%</text>
+<line x1="60.0" y1="172.5" x2="700.0" y2="172.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="176.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">8%</text>
+<line x1="60.0" y1="117.5" x2="700.0" y2="117.5" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="121.5" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">10%</text>
+<text x="60.0" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2006</text>
+<text x="124.5" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2007</text>
+<text x="189.1" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2008</text>
+<text x="253.6" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2009</text>
+<text x="318.2" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2010</text>
+<text x="382.7" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2011</text>
+<text x="447.2" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2012</text>
+<text x="511.8" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2013</text>
+<text x="576.3" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2014</text>
+<text x="640.8" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2015</text>
+<path d="M60.0 263.2L65.4 260.5L70.8 263.2L76.1 263.2L81.5 266.0L86.9 266.0L92.3 263.2L97.6 263.2L103.0 268.8L108.4 271.5L113.8 268.8L119.2 271.5L124.5 266.0L129.9 268.8L135.3 271.5L140.7 268.8L146.1 271.5L151.4 266.0L156.8 263.2L162.2 266.0L167.6 263.2L172.9 263.2L178.3 263.2L183.7 255.0L189.1 255.0L194.5 257.8L199.8 252.2L205.2 255.0L210.6 244.0L216.0 238.5L221.3 233.0L226.7 224.8L232.1 224.8L237.5 213.8L242.9 205.5L248.2 191.8L253.6 178.0L259.0 164.2L264.4 153.3L269.7 145.0L275.1 134.0L280.5 131.2L285.9 131.2L291.3 128.5L296.6 123.0L302.0 117.5L307.4 120.2L312.8 120.2L318.2 123.0L323.5 123.0L328.9 120.2L334.3 120.2L339.7 128.5L345.0 134.0L350.4 134.0L355.8 131.2L361.2 131.2L366.6 134.0L371.9 123.0L377.3 136.7L382.7 142.2L388.1 145.0L393.4 145.0L398.8 142.2L404.2 145.0L409.6 142.2L415.0 145.0L420.3 145.0L425.7 145.0L431.1 150.5L436.5 156.0L441.8 158.8L447.2 164.2L452.6 164.2L458.0 167.0L463.4 167.0L468.7 167.0L474.1 167.0L479.5 167.0L484.9 169.8L490.3 178.0L495.6 178.0L501.0 180.8L506.4 175.2L511.8 172.5L517.1 180.8L522.5 186.2L527.9 183.5L533.3 186.2L538.7 186.2L544.0 191.8L549.4 194.5L554.8 194.5L560.2 194.5L565.5 202.8L570.9 208.2L576.3 211.0L581.7 208.2L587.1 208.2L592.4 222.0L597.8 219.2L603.2 224.8L608.6 222.0L613.9 224.8L619.3 230.2L624.7 235.8L630.1 233.0L635.5 238.5L640.8 235.8L646.2 241.2L651.6 244.0L657.0 244.0L662.4 238.5L667.7 246.8L673.1 249.5L678.5 252.2L683.9 255.0L689.2 255.0L694.6 252.2L700.0 255.0" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.4" cy="271.5" r="4" fill="#2f5574"/>
+<text x="108.4" y="291.5" font-size="11.5" fill="#18181b" text-anchor="middle" font-weight="400">2006 年 10 月 4.4%</text>
+<circle cx="302.0" cy="117.5" r="4" fill="#2f5574"/>
+<text x="310.0" y="107.5" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">2009 年 10 月 10.0%</text>
+<circle cx="683.9" cy="255.0" r="4" fill="#2f5574"/>
+<text x="683.9" y="277.0" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="400">2015 年 9 月回到 5.0%</text>
+</svg>

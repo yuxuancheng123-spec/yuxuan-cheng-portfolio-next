@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">美联储的资产规模八年里变成了五倍</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">美联储总资产，万亿美元，季度平均，2007—2014 年</text>
+<line x1="60.0" y1="310.0" x2="700.0" y2="310.0" stroke="#a8a29e" stroke-width="1"/>
+<text x="52.0" y="314.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">0</text>
+<line x1="60.0" y1="268.0" x2="700.0" y2="268.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="272.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">1</text>
+<line x1="60.0" y1="226.0" x2="700.0" y2="226.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="230.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">2</text>
+<line x1="60.0" y1="184.0" x2="700.0" y2="184.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="188.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">3</text>
+<line x1="60.0" y1="142.0" x2="700.0" y2="142.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="146.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">4</text>
+<line x1="60.0" y1="100.0" x2="700.0" y2="100.0" stroke="#ebe6de" stroke-width="1"/>
+<text x="52.0" y="104.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">5</text>
+<text x="60.0" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2007</text>
+<text x="142.6" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2008</text>
+<text x="225.2" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2009</text>
+<text x="307.7" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2010</text>
+<text x="390.3" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2011</text>
+<text x="472.9" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2012</text>
+<text x="555.5" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2013</text>
+<text x="638.1" y="330.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">2014</text>
+<path d="M60.0 273.7L80.6 273.4L101.3 273.4L121.9 272.9L142.6 272.6L163.2 272.6L183.9 270.6L204.5 225.0L225.2 227.4L245.8 221.5L266.5 223.4L287.1 217.9L307.7 214.4L328.4 211.9L349.0 212.7L369.7 211.6L390.3 204.3L411.0 194.2L431.6 189.7L452.3 190.1L472.9 187.7L493.5 189.8L514.2 190.8L534.8 189.9L555.5 181.5L576.1 169.1L596.8 158.2L617.4 146.6L638.1 136.6L658.7 128.9L679.4 124.6L700.0 121.6" fill="none" stroke="#2f5574" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="204.5" y1="84.0" x2="204.5" y2="217.0" stroke="#a8a29e" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="198.5" y="82.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">第一轮买债（2008.11）</text>
+<line x1="369.7" y1="84.0" x2="369.7" y2="203.6" stroke="#a8a29e" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="363.7" y="82.0" font-size="11" fill="#71717a" text-anchor="end" font-weight="400">第二轮买债（2010.11）</text>
+<circle cx="60.0" cy="273.7" r="4" fill="#2f5574"/>
+<text x="64.0" y="261.7" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">2007 年初 0.87 万亿</text>
+<circle cx="204.5" cy="225.0" r="4" fill="#2f5574"/>
+<text x="214.5" y="243.0" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">2008 年第 4 季度 2.02 万亿，一个季度翻倍</text>
+<circle cx="700.0" cy="121.6" r="4" fill="#2f5574"/>
+<text x="692.0" y="109.6" font-size="11.5" fill="#18181b" text-anchor="end" font-weight="400">2014 年底 4.48 万亿（约 5.2 倍）</text>
+</svg>
