@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteNav } from "@/components/site-nav";
 import { courseName, courses, entryLabel, getCourse } from "@/data/notes";
 import { getNotes } from "@/lib/notes";
+import { CrisisTimeline } from "@/components/notes/crisis-timeline";
 
 type CoursePageProps = { params: Promise<{ course: string }> };
 
@@ -53,6 +54,13 @@ export default async function CoursePage({ params }: CoursePageProps) {
             {course.description}
           </p>
         )}
+
+        {course.slug === "crises" ? (
+          <CrisisTimeline
+            courseSlug={course.slug}
+            chapters={Object.fromEntries(notes.map((note) => [note.slug, note.lecture]))}
+          />
+        ) : null}
 
         <section aria-labelledby="lectures-heading" className="mt-12">
           <h2 id="lectures-heading" className="font-serif text-base uppercase tracking-wide text-muted">
