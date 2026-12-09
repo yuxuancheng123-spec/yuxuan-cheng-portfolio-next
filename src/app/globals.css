@@ -1278,3 +1278,19 @@ main {
 .yc-prose.is-plain figure {
   margin-block: 1.8em;
 }
+
+/* Nested outline lists: 1. → a. → bullet → small bullet */
+.yc-prose .yc-outline ol,
+.yc-prose .yc-outline ul { padding-left: 1.5em; margin: 0.3em 0 0; }
+.yc-prose .yc-outline > ol,
+.yc-prose .yc-outline > ul { padding-left: 1.4em; margin-top: 0; }
+.yc-prose .yc-outline ol[data-depth="1"] { list-style: decimal; }
+.yc-prose .yc-outline ol[data-depth="2"] { list-style: lower-alpha; }
+.yc-prose .yc-outline ol[data-depth="3"],
+.yc-prose .yc-outline ol[data-depth="4"] { list-style: disc; }
+.yc-prose .yc-outline ol[data-depth="4"] { list-style: circle; }
+.yc-prose .yc-outline ul { list-style: disc; }
+.yc-prose .yc-outline li > ol,
+.yc-prose .yc-outline li > ul { color: var(--yc-muted, inherit); }
+.yc-prose .yc-outline li + li { margin-top: 0.25em; }
+.yc-prose .yc-outline > ol > li + li { margin-top: 0.6em; }

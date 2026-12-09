@@ -101,6 +101,49 @@ export function slugify(text: string) {
     .replace(/^-+|-+$/g, "");
 }
 
+type OutlineNode = { ordered: boolean; text: string; children: OutlineNode[] };
+
+function parseOutline(rows: string[]): OutlineNode[] {
+  const root: OutlineNode[] = [];
+  const stack: { indent: number; list: OutlineNode[] }[] = [{ indent: -1, list: root }];
+  for (const row of rows) {
+    const m = /^(\s*)(\d+[.)]|[-*+])\s+(.*)$/.exec(row);
+    if (!m) {
+      const top = stack[stack.length - 1].list;
+      if (row.trim() && top.length) top[top.length - 1].text += " " + row.trim();
+      continue;
+    }
+    const indent = m[1].length;
+    while (stack.length > 1 && indent <= stack[stack.length - 1].indent) stack.pop();
+    const node: OutlineNode = { ordered: /\d/.test(m[2]), text: m[3], children: [] };
+    stack[stack.length - 1].list.push(node);
+    stack.push({ indent, list: node.children });
+  }
+  return root;
+}
+
+function renderOutline(nodes: OutlineNode[], key: string, depth: number): ReactNode[] {
+  const groups: OutlineNode[][] = [];
+  for (const node of nodes) {
+    const last = groups[groups.length - 1];
+    if (last && last[0].ordered === node.ordered) last.push(node);
+    else groups.push([node]);
+  }
+  return groups.map((group, g) => {
+    const items = group.map((node, n) => (
+      <li key={n}>
+        {renderInline(node.text, `${key}-${g}-${n}`)}
+        {node.children.length ? renderOutline(node.children, `${key}-${g}-${n}`, depth + 1) : null}
+      </li>
+    ));
+    return group[0].ordered ? (
+      <ol key={g} data-depth={depth}>{items}</ol>
+    ) : (
+      <ul key={g}>{items}</ul>
+    );
+  });
+}
+
 export function renderMarkdown(source: string): ReactNode[] {
   const lines = source.replace(/\r\n?/g, "\n").split("\n");
   const blocks: ReactNode[] = [];
@@ -130,7 +173,13 @@ export function renderMarkdown(source: string): ReactNode[] {
       i++;
       while (i < lines.length && !/^\s*:::\s*$/.test(lines[i])) inner.push(lines[i++]);
       i++; // closing :::
-      if (kind === "cards") {
+      if (kind === "outline") {
+        blocks.push(
+          <div key={key} className="yc-outline">
+            {renderOutline(parseOutline(inner), key, 1)}
+          </div>,
+        );
+      } else if (kind === "cards") {
         const items = inner
           .filter((row) => isBullet(row))
           .map((row) => row.replace(/^\s*[-*+]\s+/, "").split("|").map((part) => part.trim()));
