@@ -124,6 +124,15 @@ function ResearchSections({ item }: { item: ResearchItem }) {
 export function ResearchDetail({ item, previous, next }: ResearchDetailProps) {
   return (
     <DetailShell item={item} previous={previous} next={next}>
+      {item.authors ? (
+        <div className="mt-6 text-sm text-muted">
+          <p>{item.authors.split(/(Cheng, Y\.\*?)/).map((part, index) =>
+            part.startsWith("Cheng, Y.") ? <strong key={index}>{part}</strong> : part,
+          )}</p>
+          {item.authorNote ? <p className="mt-1 text-xs">{item.authorNote}</p> : null}
+          <p className="mt-2">{item.publicationStatus}</p>
+        </div>
+      ) : null}
       <ResearchQuestion item={item} />
       <TheorySection item={item} />
       <StudyDesign item={item} />

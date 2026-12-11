@@ -71,6 +71,8 @@ export type ResearchItem = DetailBase & {
   insightLabel: string;
   insights: string[];
   publicationStatus: string;
+  authors?: string;
+  authorNote?: string;
   conference?: string;
   sections: ContentSection[];
 };
@@ -336,19 +338,19 @@ export const researchItems: ResearchItem[] = [
   {
     slug: "network-crafting",
     kind: "Research",
-    title: "Enhancing Creativity in Diverse Workgroups: The Role of Network Crafting",
+    title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
     subtitle: "How employees actively reshape relationships to access resources across work and home.",
     summary:
       "A two-study research project examining network crafting, positive affect, performance, work-to-family facilitation, and the moderating role of workgroup diversity.",
     seoDescription:
       "Research on how network crafting supports positive affect, task and creative performance, and work-to-family facilitation in diverse workgroups.",
     year: "2026",
-    status: "Working paper",
+    status: "Accepted / In press",
     roleLabel: "Contribution",
     role: "Theory development, study design, analysis, and manuscript development",
     methods: ["SEM", "PROCESS", "Multilevel analysis", "Diary study"],
     visual: "network-study",
-    links: [],
+    links: [{ label: "DOI: 10.1108/CDI-11-2025-0688", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true }],
     relatedItems: ["/research/china-aigc-legal-clause-to-control"],
     researchQuestion:
       "When and how does network crafting help employees in diverse workgroups acquire resources that improve performance at work and enrichment at home?",
@@ -385,8 +387,10 @@ export const researchItems: ResearchItem[] = [
       "The model extends beyond work outcomes to work-to-family facilitation.",
       "Workgroup diversity is examined as a boundary condition rather than assumed to be uniformly beneficial or harmful.",
     ],
-    publicationStatus: "Manuscript in progress",
-    conference: "Presented at the CSSPA Annual Meeting",
+    publicationStatus: "Accepted for publication in Career Development International on December 11, 2026 (in press).",
+    authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
+    authorNote: "* Co-first authors.",
+    conference: "Presented as Enhancing Creativity in Diverse Workgroups: The Role of Network Crafting at the Chinese Association of Social Psychology Annual Meeting, Guilin, August 2024",
     sections: [
       {
         heading: "My contribution",

@@ -105,7 +105,7 @@ export function Intro() {
         <Link href="/research/network-crafting" className="yc-underline">
           organizational behavior research
         </Link>{" "}
-        is under revision at <em>Career Development International</em>.
+        has been accepted for publication in <em>Career Development International</em>.
       </p>
       <p>Open to conversations about responsible AI, privacy engineering, and research collaboration.</p>
     </div>
@@ -188,7 +188,9 @@ export function ResearchSection() {
               </h3>
               {entry.authors ? (
                 <p className="mt-1.5 text-sm text-muted">
-                  {entry.authors}
+                  {entry.authors.split(/(Cheng, Y\.\*?)/).map((part, index) =>
+                    part.startsWith("Cheng, Y.") ? <strong key={index}>{part}</strong> : part,
+                  )}
                   {entry.note ? <span className="mt-0.5 block text-xs text-subtle">{entry.note}</span> : null}
                 </p>
               ) : null}
