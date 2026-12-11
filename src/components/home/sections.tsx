@@ -171,15 +171,7 @@ export function ResearchSection() {
           >
             {entry.image && entry.href ? <Thumb src={entry.image.src} alt={entry.image.alt} href={entry.href} /> : null}
             <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
-                <p className="text-xs text-subtle">{entry.venue}</p>
-                {entry.badge ? (
-                  <span className="rounded-md bg-[#fbeee0] px-2 py-0.5 text-[11px] font-medium text-[#9a5b1c]">
-                    {entry.badge}
-                  </span>
-                ) : null}
-              </div>
-              <h3 className="mt-2 font-serif text-base leading-snug text-ink">
+              <h3 className="font-serif text-base leading-snug text-ink">
                 {entry.href ? (
                   <Link
                     href={entry.href}
@@ -194,14 +186,16 @@ export function ResearchSection() {
               </h3>
               {entry.authors ? (
                 <p className="mt-1.5 text-sm text-muted">
-                  {entry.authors.split(/(Cheng, Y\.\*?)/).map((part, index) =>
-                    part.startsWith("Cheng, Y.") ? <strong key={index}>{part}</strong> : part,
-                  )}
-                  {entry.note ? <span className="mt-0.5 block text-xs text-subtle">{entry.note}</span> : null}
+                  {entry.authors}
+                  {entry.note ? <span className="text-xs text-subtle"> {entry.note}</span> : null}
                 </p>
               ) : null}
+              <p className="mt-1 text-sm text-subtle">
+                {entry.venue}
+                {entry.badge ? ` · ${entry.badge}` : null}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-muted">{entry.summary}</p>
               <LinkRow links={entry.links} />
-              <p className="mt-3 text-sm italic leading-relaxed text-subtle">{entry.summary}</p>
             </div>
           </article>
         ))}

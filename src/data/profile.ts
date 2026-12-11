@@ -73,10 +73,10 @@ export type ResearchEntry = {
 export const research: ResearchEntry[] = [
   {
     venue: "Career Development International",
-    badge: "In press",
+    badge: "in press",
     title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
     authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
-    note: "* Co-first authors",
+    note: "(*co-first authors)",
     summary:
       "A three-wave survey (N = 222) and a diary study (N = 199) on how network crafting builds resources that carry over from work to home in diverse workgroups.",
     href: "https://doi.org/10.1108/CDI-11-2025-0688",
@@ -98,11 +98,11 @@ export const research: ResearchEntry[] = [
     ],
   },
   {
-    venue: "CASP Annual Meeting · Guilin, 2024",
-    badge: "First-author talk",
+    venue: "Chinese Association of Social Psychology Annual Meeting, Guilin, 2024",
+    badge: "conference talk",
     title: "Enhancing Creativity in Diverse Workgroups: The Role of Network Crafting",
     authors: "Cheng, Y., Wang, H., van Gool, P., & Zhang, Z.",
-    summary: "Presented at the Chinese Association of Social Psychology Annual Meeting.",
+    summary: "First-author presentation.",
     links: [],
   },
 ];
