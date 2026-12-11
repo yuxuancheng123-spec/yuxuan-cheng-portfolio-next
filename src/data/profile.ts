@@ -73,7 +73,6 @@ export type ResearchEntry = {
 export const research: ResearchEntry[] = [
   {
     venue: "Career Development International",
-    badge: "in press",
     title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
     authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
     note: "(*co-first authors)",
