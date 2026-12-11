@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function ResearchPage() {
-  redirect("/research/network-crafting");
+  redirect("/research/china-aigc-legal-clause-to-control");
 }

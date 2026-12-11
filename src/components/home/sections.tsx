@@ -55,9 +55,11 @@ function LinkRow({ links }: { links: LinkItem[] }) {
 }
 
 function Thumb({ src, alt, href }: { src: string; alt: string; href: string }) {
+  const external = href.startsWith("http");
   return (
     <Link
       href={href}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       tabIndex={-1}
       aria-hidden="true"
       className="relative block aspect-[16/10] w-full self-start overflow-hidden rounded-lg border border-line bg-[#f3efe8] sm:w-44 sm:shrink-0"
@@ -102,9 +104,9 @@ export function Intro() {
         At FacesMarket (元脸), I research synthetic media and likeness rights and help shape
         permission-first workflows. I hold an M.A. in AI, Ethics and Society from the
         University of Hong Kong, and my training in business psychology still shapes the work — my{" "}
-        <Link href="/research/network-crafting" className="yc-underline">
+        <a href="https://doi.org/10.1108/CDI-11-2025-0688" target="_blank" rel="noopener noreferrer" className="yc-underline">
           organizational behavior research
-        </Link>{" "}
+        </a>{" "}
         has been accepted for publication in <em>Career Development International</em>.
       </p>
       <p>Open to conversations about responsible AI, privacy engineering, and research collaboration.</p>
@@ -179,7 +181,11 @@ export function ResearchSection() {
               </div>
               <h3 className="mt-2 font-serif text-base leading-snug text-ink">
                 {entry.href ? (
-                  <Link href={entry.href} className="transition-colors hover:text-accent">
+                  <Link
+                    href={entry.href}
+                    {...(entry.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className="transition-colors hover:text-accent"
+                  >
                     {entry.title}
                   </Link>
                 ) : (

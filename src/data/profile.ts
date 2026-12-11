@@ -73,18 +73,15 @@ export type ResearchEntry = {
 export const research: ResearchEntry[] = [
   {
     venue: "Career Development International",
-    badge: "Accepted / In press",
+    badge: "In press",
     title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
     authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
-    note: "* Co-first authors. Accepted for publication on December 11, 2026.",
+    note: "* Co-first authors",
     summary:
       "A three-wave survey (N = 222) and a diary study (N = 199) on how network crafting builds resources that carry over from work to home in diverse workgroups.",
-    href: "/research/network-crafting",
+    href: "https://doi.org/10.1108/CDI-11-2025-0688",
     image: { src: "/images/work/network-model.jpg", alt: "Conceptual pathway from network crafting to work-to-family facilitation" },
-    links: [
-      { label: "Project", href: "/research/network-crafting" },
-      { label: "DOI", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true },
-    ],
+    links: [{ label: "DOI", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true }],
   },
   {
     venue: "Paper in revision · 2026",
