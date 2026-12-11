@@ -6,6 +6,7 @@ import {
   experience,
   news,
   projects,
+  publications,
   research,
   type LinkItem,
 } from "@/data/profile";
@@ -200,6 +201,29 @@ export function ResearchSection() {
           </article>
         ))}
       </div>
+      <h3 className="mt-10 text-xs uppercase tracking-wider text-subtle">Publications &amp; presentations</h3>
+      <ul className="mt-4 space-y-4">
+        {publications.map((pub) => (
+          <li key={pub.italic + pub.before} className="pl-6 -indent-6 text-sm leading-relaxed text-muted">
+            {pub.before}
+            <em>{pub.italic}</em>
+            {pub.after}
+            {pub.doi ? (
+              <>
+                {" "}
+                <a
+                  href={`https://doi.org/${pub.doi}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="yc-underline break-all"
+                >
+                  https://doi.org/{pub.doi}
+                </a>
+              </>
+            ) : null}
+          </li>
+        ))}
+      </ul>
     </Section>
   );
 }
