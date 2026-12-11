@@ -55,9 +55,11 @@ function LinkRow({ links }: { links: LinkItem[] }) {
 }
 
 function Thumb({ src, alt, href }: { src: string; alt: string; href: string }) {
+  const external = href.startsWith("http");
   return (
     <Link
       href={href}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       tabIndex={-1}
       aria-hidden="true"
       className="relative block aspect-[16/10] w-full self-start overflow-hidden rounded-lg border border-line bg-[#f3efe8] sm:w-44 sm:shrink-0"
@@ -102,9 +104,9 @@ export function Intro() {
         At FacesMarket (元脸), I research synthetic media and likeness rights and help shape
         permission-first workflows. I hold an M.A. in AI, Ethics and Society from the
         University of Hong Kong, and my training in business psychology still shapes the work — my{" "}
-        <Link href="/research/network-crafting" className="yc-underline">
+        <a href="https://doi.org/10.1108/CDI-11-2025-0688" target="_blank" rel="noopener noreferrer" className="yc-underline">
           organizational behavior research
-        </Link>{" "}
+        </a>{" "}
         has been accepted for publication in <em>Career Development International</em>.
       </p>
       <p>Open to conversations about responsible AI, privacy engineering, and research collaboration.</p>
@@ -169,17 +171,13 @@ export function ResearchSection() {
           >
             {entry.image && entry.href ? <Thumb src={entry.image.src} alt={entry.image.alt} href={entry.href} /> : null}
             <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
-                <p className="text-xs text-subtle">{entry.venue}</p>
-                {entry.badge ? (
-                  <span className="rounded-md bg-[#fbeee0] px-2 py-0.5 text-[11px] font-medium text-[#9a5b1c]">
-                    {entry.badge}
-                  </span>
-                ) : null}
-              </div>
-              <h3 className="mt-2 font-serif text-base leading-snug text-ink">
+              <h3 className="font-serif text-base leading-snug text-ink">
                 {entry.href ? (
-                  <Link href={entry.href} className="transition-colors hover:text-accent">
+                  <Link
+                    href={entry.href}
+                    {...(entry.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className="transition-colors hover:text-accent"
+                  >
                     {entry.title}
                   </Link>
                 ) : (
@@ -188,14 +186,16 @@ export function ResearchSection() {
               </h3>
               {entry.authors ? (
                 <p className="mt-1.5 text-sm text-muted">
-                  {entry.authors.split(/(Cheng, Y\.\*?)/).map((part, index) =>
-                    part.startsWith("Cheng, Y.") ? <strong key={index}>{part}</strong> : part,
-                  )}
-                  {entry.note ? <span className="mt-0.5 block text-xs text-subtle">{entry.note}</span> : null}
+                  {entry.authors}
+                  {entry.note ? <span className="text-xs text-subtle"> {entry.note}</span> : null}
                 </p>
               ) : null}
+              <p className="mt-1 text-sm text-subtle">
+                {entry.venue}
+                {entry.badge ? ` · ${entry.badge}` : null}
+              </p>
+              {entry.summary ? <p className="mt-3 text-sm leading-relaxed text-muted">{entry.summary}</p> : null}
               <LinkRow links={entry.links} />
-              <p className="mt-3 text-sm italic leading-relaxed text-subtle">{entry.summary}</p>
             </div>
           </article>
         ))}

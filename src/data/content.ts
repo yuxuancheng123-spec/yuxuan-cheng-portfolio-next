@@ -71,8 +71,6 @@ export type ResearchItem = DetailBase & {
   insightLabel: string;
   insights: string[];
   publicationStatus: string;
-  authors?: string;
-  authorNote?: string;
   conference?: string;
   sections: ContentSection[];
 };
@@ -335,77 +333,6 @@ export const workItems: WorkItem[] = [
 ];
 
 export const researchItems: ResearchItem[] = [
-  {
-    slug: "network-crafting",
-    kind: "Research",
-    title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
-    subtitle: "How employees actively reshape relationships to access resources across work and home.",
-    summary:
-      "A two-study research project examining network crafting, positive affect, performance, work-to-family facilitation, and the moderating role of workgroup diversity.",
-    seoDescription:
-      "Research on how network crafting supports positive affect, task and creative performance, and work-to-family facilitation in diverse workgroups.",
-    year: "2026",
-    status: "Accepted / In press",
-    roleLabel: "Contribution",
-    role: "Theory development, study design, analysis, and manuscript development",
-    methods: ["SEM", "PROCESS", "Multilevel analysis", "Diary study"],
-    visual: "network-study",
-    links: [{ label: "DOI: 10.1108/CDI-11-2025-0688", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true }],
-    relatedItems: ["/research/china-aigc-legal-clause-to-control"],
-    researchQuestion:
-      "When and how does network crafting help employees in diverse workgroups acquire resources that improve performance at work and enrichment at home?",
-    theoreticalBackground:
-      "Network crafting treats workplace relationships as something employees can actively shape. The project connects this behavior to resource generation and positive affect, while examining whether workgroup diversity changes the value of those efforts.",
-    theories: ["Job crafting", "Conservation of resources", "Work-home resources", "Workgroup diversity"],
-    studies: [
-      {
-        label: "Study 1",
-        title: "Three-wave field design",
-        description:
-          "A temporally separated design testing the proposed indirect effects across network crafting, positive affect, performance, and work-to-family facilitation.",
-        meta: "N = 222",
-      },
-      {
-        label: "Study 2",
-        title: "Three-day diary study",
-        description:
-          "A repeated-measures design examining within-person variation in network crafting and daily resource enrichment.",
-        meta: "Final N = 199",
-      },
-    ],
-    model: [
-      "Network crafting",
-      "Positive affect",
-      "Task performance",
-      "Creative performance",
-      "Work-to-family facilitation",
-    ],
-    insightLabel: "Main findings",
-    insights: [
-      "Network crafting is modeled as a proactive route to relational and emotional resources.",
-      "Positive affect explains how network crafting can translate into task and creative performance.",
-      "The model extends beyond work outcomes to work-to-family facilitation.",
-      "Workgroup diversity is examined as a boundary condition rather than assumed to be uniformly beneficial or harmful.",
-    ],
-    publicationStatus: "Accepted for publication in Career Development International on December 11, 2026 (in press).",
-    authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
-    authorNote: "* Co-first authors.",
-    conference: "Presented as Enhancing Creativity in Diverse Workgroups: The Role of Network Crafting at the Chinese Association of Social Psychology Annual Meeting, Guilin, August 2024",
-    sections: [
-      {
-        heading: "My contribution",
-        paragraphs: [
-          "My work spans theoretical framing, the two-study research design, analytical strategy, interpretation, and manuscript development. I am especially interested in connecting workplace network behavior to both performance and resource enrichment beyond work.",
-        ],
-      },
-      {
-        heading: "Reflection",
-        paragraphs: [
-          "The project reinforced the importance of separating between-person patterns from daily within-person behavior. It also sharpened my interest in systems where individual agency interacts with structural conditions such as team composition and access to resources.",
-        ],
-      },
-    ],
-  },
 ];
 
 // Writing pages were retired from the site; restore entries from git history if needed.

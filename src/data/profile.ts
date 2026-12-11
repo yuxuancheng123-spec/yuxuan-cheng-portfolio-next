@@ -63,7 +63,7 @@ export type ResearchEntry = {
   title: string;
   authors?: string;
   note?: string;
-  summary: string;
+  summary?: string;
   /** Detail page; omit for entries listed on the homepage only. */
   href?: string;
   image?: { src: string; alt: string };
@@ -72,19 +72,11 @@ export type ResearchEntry = {
 
 export const research: ResearchEntry[] = [
   {
-    venue: "Career Development International",
-    badge: "Accepted / In press",
+    venue: "Career Development International, 2026",
     title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
     authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
-    note: "* Co-first authors. Accepted for publication on December 11, 2026.",
-    summary:
-      "A three-wave survey (N = 222) and a diary study (N = 199) on how network crafting builds resources that carry over from work to home in diverse workgroups.",
-    href: "/research/network-crafting",
-    image: { src: "/images/work/network-model.jpg", alt: "Conceptual pathway from network crafting to work-to-family facilitation" },
-    links: [
-      { label: "Project", href: "/research/network-crafting" },
-      { label: "DOI", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true },
-    ],
+    href: "https://doi.org/10.1108/CDI-11-2025-0688",
+    links: [{ label: "DOI", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true }],
   },
   {
     venue: "Paper in revision · 2026",
@@ -99,14 +91,6 @@ export const research: ResearchEntry[] = [
       { label: "Code", href: "https://github.com/yuxuancheng123-spec/china-aigc-compliance-evidence", external: true },
       { label: "Norm Explorer", href: "https://yuxuancheng123-spec.github.io/china-aigc-compliance-evidence/explorer/", external: true },
     ],
-  },
-  {
-    venue: "CASP Annual Meeting · Guilin, 2024",
-    badge: "First-author talk",
-    title: "Enhancing Creativity in Diverse Workgroups: The Role of Network Crafting",
-    authors: "Cheng, Y., Wang, H., van Gool, P., & Zhang, Z.",
-    summary: "Presented at the Chinese Association of Social Psychology Annual Meeting.",
-    links: [],
   },
 ];
 
