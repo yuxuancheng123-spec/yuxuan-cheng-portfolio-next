@@ -194,7 +194,7 @@ export function ResearchSection() {
                 {entry.venue}
                 {entry.badge ? ` · ${entry.badge}` : null}
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-muted">{entry.summary}</p>
+              {entry.summary ? <p className="mt-3 text-sm leading-relaxed text-muted">{entry.summary}</p> : null}
               <LinkRow links={entry.links} />
             </div>
           </article>
