@@ -72,6 +72,13 @@ export type ResearchEntry = {
 
 export const research: ResearchEntry[] = [
   {
+    venue: "Career Development International, 2026",
+    title: "Navigating Diversity: The Role of Network Crafting in Resource Enrichment Across Work and Home",
+    authors: "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z.",
+    href: "https://doi.org/10.1108/CDI-11-2025-0688",
+    links: [{ label: "DOI", href: "https://doi.org/10.1108/CDI-11-2025-0688", external: true }],
+  },
+  {
     venue: "Paper in revision · 2026",
     title: "China AIGC Legal-Clause-to-Control Framework",
     summary:
@@ -84,32 +91,6 @@ export const research: ResearchEntry[] = [
       { label: "Code", href: "https://github.com/yuxuancheng123-spec/china-aigc-compliance-evidence", external: true },
       { label: "Norm Explorer", href: "https://yuxuancheng123-spec.github.io/china-aigc-compliance-evidence/explorer/", external: true },
     ],
-  },
-];
-
-/** Publications and presentations, written as APA 7 references. */
-export type Publication = {
-  /** Text before the italic part. */
-  before: string;
-  /** Italic part: journal name for articles, title for presentations. */
-  italic: string;
-  /** Text after the italic part. */
-  after?: string;
-  doi?: string;
-};
-
-export const publications: Publication[] = [
-  {
-    before:
-      "Wang, H.*, Cheng, Y.*, van Gool, P., & Zhang, Z. (2026). Navigating diversity: The role of network crafting in resource enrichment across work and home. ",
-    italic: "Career Development International",
-    after: ".",
-    doi: "10.1108/CDI-11-2025-0688",
-  },
-  {
-    before: "Cheng, Y., Wang, H., van Gool, P., & Zhang, Z. (2024, August). ",
-    italic: "Enhancing creativity in diverse workgroups: The role of network crafting",
-    after: " [Conference presentation]. Chinese Association of Social Psychology Annual Meeting, Guilin, China.",
   },
 ];
 
