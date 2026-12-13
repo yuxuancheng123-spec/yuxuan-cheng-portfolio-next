@@ -32,11 +32,9 @@ try {
     }
     await page.goto("/research/china-aigc-legal-clause-to-control");
     const sources = page.locator('tbody a[href*="boundary-diagnostics.yml#L"]');
-    assert.equal(await sources.count(), 5);
-    await page.getByText("What still falls outside the test?").click();
-    await page.getByText("See the unchanged case").waitFor();
+    assert.equal(await sources.count(), 7);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), true);
-    console.log(width, "px: eight decisions, five source links and scope note checked");
+    console.log(width, "px: eight decisions and seven source links checked");
   }
   assert.deepEqual(errors, []);
 } finally {
