@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'src/**'
+      - 'scripts/check-project-pages.mjs'
       - 'package.json'
       - 'pnpm-lock.yaml'
       - '.github/workflows/project-pages.yml'
@@ -25,3 +26,11 @@ jobs:
       - run: pnpm exec tsc --noEmit
       - run: pnpm exec eslint src/app/work/ai-generated-actor-compliance src/app/research/china-aigc-legal-clause-to-control src/data/profile.ts
       - run: pnpm build
+      - name: Test project pages in Chrome
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
+          pnpm start --hostname 127.0.0.1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl -fsS --retry 10 --retry-delay 1 --retry-connrefused http://127.0.0.1:3000/ -o /dev/null
+          NODE_PATH="$RUNNER_TEMP/browser/node_modules" node scripts/check-project-pages.mjs
