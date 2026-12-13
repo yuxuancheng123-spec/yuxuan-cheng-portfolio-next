@@ -1,0 +1,105 @@
+{
+  "version": "actor-compliance-rules-2026-12-13",
+  "rows": [
+    {
+      "id": "AD-yes-verified-verified",
+      "rules": [],
+      "score": 0,
+      "decision": "approve",
+      "path": "standard_release_review",
+      "gaps": []
+    },
+    {
+      "id": "AD-yes-verified-unknown",
+      "rules": [
+        "R-06"
+      ],
+      "score": 3,
+      "decision": "manual_review",
+      "path": "manual_compliance_review",
+      "gaps": [
+        "consent.motion_scope is not verified"
+      ]
+    },
+    {
+      "id": "AD-yes-expired-verified",
+      "rules": [
+        "R-06"
+      ],
+      "score": 3,
+      "decision": "manual_review",
+      "path": "manual_compliance_review",
+      "gaps": [
+        "consent.voice_scope is not verified"
+      ]
+    },
+    {
+      "id": "AD-yes-expired-unknown",
+      "rules": [
+        "R-06"
+      ],
+      "score": 3,
+      "decision": "manual_review",
+      "path": "manual_compliance_review",
+      "gaps": [
+        "consent.voice_scope is not verified",
+        "consent.motion_scope is not verified"
+      ]
+    },
+    {
+      "id": "AD-no-verified-verified",
+      "rules": [
+        "R-01"
+      ],
+      "score": 5,
+      "decision": "reject",
+      "path": "compliance_admin_block_and_incident_review",
+      "gaps": [
+        "consent.commercial_use_authorized is not yes"
+      ]
+    },
+    {
+      "id": "AD-no-verified-unknown",
+      "rules": [
+        "R-01",
+        "R-06"
+      ],
+      "score": 8,
+      "decision": "reject",
+      "path": "compliance_admin_block_and_incident_review",
+      "gaps": [
+        "consent.commercial_use_authorized is not yes",
+        "consent.motion_scope is not verified"
+      ]
+    },
+    {
+      "id": "AD-no-expired-verified",
+      "rules": [
+        "R-01",
+        "R-06"
+      ],
+      "score": 8,
+      "decision": "reject",
+      "path": "compliance_admin_block_and_incident_review",
+      "gaps": [
+        "consent.commercial_use_authorized is not yes",
+        "consent.voice_scope is not verified"
+      ]
+    },
+    {
+      "id": "AD-no-expired-unknown",
+      "rules": [
+        "R-01",
+        "R-06"
+      ],
+      "score": 8,
+      "decision": "reject",
+      "path": "compliance_admin_block_and_incident_review",
+      "gaps": [
+        "consent.commercial_use_authorized is not yes",
+        "consent.voice_scope is not verified",
+        "consent.motion_scope is not verified"
+      ]
+    }
+  ]
+}

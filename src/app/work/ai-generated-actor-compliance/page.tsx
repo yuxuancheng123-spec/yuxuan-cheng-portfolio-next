@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ScopeLab } from "./scope-lab";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -25,8 +26,8 @@ const contributions = [
     body: "Likeness, voice, motion, training use, territory, duration, and revocation are recorded separately, so a valid likeness licence cannot hide a missing voice or training permission. An uploaded contract counts as submitted evidence until someone reviews it.",
   },
   {
-    title: "Hard stops and evidence gates decide; the score only ranks",
-    body: "Four of the 13 rules are hard stops — unverified commercial use of a real person, sexual or defamatory portrayal, a minor in a sensitive context, and training without separate permission — and block release outright. The score orders the rest of the queue. Release still needs accepted evidence and business, privacy, legal, and brand-safety approvals.",
+    title: "How an assessment reaches a decision",
+    body: "Four of the 13 rules block a request outright. Otherwise, missing evidence or a score of 9 or more sends it to manual review. Scores from 5 to 8 lead to conditional approval when evidence is complete. The separate release workflow tracks approvals.",
   },
   {
     title: "One rulebook, two engines, checked against each other",
@@ -96,6 +97,8 @@ export default function ActorCompliancePage() {
           </div>
         </header>
 
+        <ScopeLab />
+
         <figure className="mt-10">
           <div className="overflow-hidden rounded-lg border border-line bg-white">
             <Image
@@ -146,7 +149,7 @@ export default function ActorCompliancePage() {
             file upload. The legal mapping is research interpretation, not legal advice.
           </p>
           <p className="mt-4 text-[15px] leading-relaxed text-muted">
-            The legal reasoning behind the rules is developed upstream in the{" "}
+            For a separate study of how regulatory text becomes a testable control, see the{" "}
             <Link href="/research/china-aigc-legal-clause-to-control" className="yc-underline">
               China AIGC Legal-Clause-to-Control Framework
             </Link>
