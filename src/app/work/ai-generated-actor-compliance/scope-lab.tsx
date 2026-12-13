@@ -28,7 +28,7 @@ export function ScopeLab() {
 
   return (
     <section aria-labelledby="scope-title" className="mt-10 rounded-xl border border-line p-5 sm:p-6">
-      <p className="text-xs uppercase tracking-wider text-accent">Interactive example · 8 recorded cases</p>
+      <p className="text-xs text-subtle">Interactive example · 8 recorded cases</p>
       <h2 id="scope-title" className="mt-2 font-serif text-xl text-ink">Can this ad go ahead?</h2>
       <p className="mt-2 text-sm leading-relaxed text-muted">
         A brand wants to use a person’s voice and motion capture in an ad. The agreement is verified.
@@ -53,11 +53,11 @@ export function ScopeLab() {
           </label>
         ))}
       </div>
-      <div aria-live="polite" aria-atomic="true" className="rounded-lg bg-accent-soft p-4">
+      <div aria-live="polite" aria-atomic="true" className="rounded-lg border border-line p-4">
         {row ? (
           <>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <strong className="font-serif text-lg text-accent">{labels[row.decision]}</strong>
+              <strong className="font-serif text-lg text-ink">{labels[row.decision]}</strong>
               <span className="text-xs text-muted">Score {row.score} · {row.rules.join(" + ") || "No rules triggered"}</span>
             </div>
             <ul className="mt-2 space-y-1 text-sm leading-relaxed text-muted">
@@ -73,7 +73,7 @@ export function ScopeLab() {
       </div>
       <p className="mt-3 text-xs leading-relaxed text-subtle">
         Synthetic inputs · {matrix.version} ·{" "}
-        <a className="yc-underline" href="https://github.com/yuxuancheng123-spec/ai-generated-actor-compliance/blob/2ac998fb119726118d3671aea9e40496f68d950d/scripts/scope_matrix.py">
+        <a className="yc-underline" href="https://github.com/yuxuancheng123-spec/ai-generated-actor-compliance/blob/e41869ab6b75a337e233b7384fe4290647b255cc/scripts/scope_matrix.py">
           Reproduce these cases
         </a>
       </p>

@@ -27,16 +27,18 @@ const contributions = [
   },
   {
     title: "Counterexamples found what designed cases missed",
-    body: "The evaluator passed all 21 original cases. Five of 11 follow-up examples produced unexpected results. Two reflected the same missing safeguard: a review with no attribution could approve or reject a label.",
+    body: "All 21 designed cases passed. Seven of 11 targeted counterexamples then routed wrongly, exposing five defects in my own evaluator — the same failure modes the project describes. Each is fixed and kept as a regression test.",
   },
 ];
 
 const diagnostics = [
   { input: "Label review passed without reviewer or date", before: "pass", after: "review", line: 22 },
   { input: "Label review failed without reviewer or date", before: "fail", after: "review", line: 42 },
-  { input: "Reviewer confirmed the scenario was out of scope", before: "pass", after: "not applicable", line: 89 },
-  { input: "Delivery exception applied at public dissemination", before: "pass", after: "fail", line: 105 },
-  { input: "Required metadata contained empty strings", before: "pass", after: "fail", line: 154 },
+  { input: "No complaint received, so the standing complaint duty was skipped", before: "not applicable", after: "review", line: 81 },
+  { input: "Reviewer confirmed the scenario was out of scope", before: "pass", after: "not applicable", line: 93 },
+  { input: "Delivery exception applied at public dissemination", before: "pass", after: "fail", line: 109 },
+  { input: "Required GB metadata keys present but null", before: "pass", after: "fail", line: 143 },
+  { input: "Required metadata contained empty strings", before: "pass", after: "fail", line: 157 },
 ];
 
 const skills = [
@@ -122,7 +124,7 @@ export default function ChinaAigcLegalClauseToControlPage() {
 
         <Section title="Evidence">
           <p className="text-[15px] leading-relaxed text-muted">
-            Five cases changed when I tightened the checks. Each link opens the exact input. The first column of
+            Seven counterexamples changed route after the fixes; they trace to five defects. Each link opens the exact input. The first column of
             results comes from the recorded baseline at 9694fb3. The second shows the tested review path.
           </p>
           <div className="yc-table-wrap mt-6">
@@ -138,7 +140,7 @@ export default function ChinaAigcLegalClauseToControlPage() {
                 {diagnostics.map((row) => (
                   <tr key={row.input} className="border-b border-line align-top">
                     <td className="py-3 pr-4 text-muted">
-                      <a className="yc-underline" href={`${REPO}/blob/efd121ce14bda7da4977341fb6b144158f2b326d/examples/boundary-diagnostics.yml#L${row.line}`}>
+                      <a className="yc-underline" href={`${REPO}/blob/fb06331f640fd903710e0a99f94619f89fc85f88/examples/boundary-diagnostics.yml#L${row.line}`}>
                         {row.input}
                       </a>
                     </td>
@@ -151,16 +153,8 @@ export default function ChinaAigcLegalClauseToControlPage() {
           </div>
           <p className="mt-4 text-xs leading-relaxed text-subtle">
             Run <code>python -m src.replay</code> to check all 13 cases. Two were added after the baseline.{" "}
-            <a className="yc-underline" href={`${REPO}/blob/efd121ce14bda7da4977341fb6b144158f2b326d/src/replay.py`}>Replay script</a>
+            <a className="yc-underline" href={`${REPO}/blob/fb06331f640fd903710e0a99f94619f89fc85f88/src/replay.py`}>Replay script</a>
           </p>
-          <details className="mt-6 border-y border-line py-4 text-sm leading-relaxed text-muted">
-            <summary className="cursor-pointer font-medium text-ink">What still falls outside the test?</summary>
-            <p className="mt-3">
-              With no complaints on record, the evaluator skips the check for handling an individual complaint.
-              That leaves a different question unanswered. Is a complaint channel available in the first place?{" "}
-              <a className="yc-underline" href={`${REPO}/blob/efd121ce14bda7da4977341fb6b144158f2b326d/examples/boundary-diagnostics.yml#L81`}>See the unchanged case</a>
-            </p>
-          </details>
         </Section>
 
         <Section title="What this project shows">
@@ -177,7 +171,7 @@ export default function ChinaAigcLegalClauseToControlPage() {
         <Section title="Scope">
           <p className="text-[15px] leading-relaxed text-muted">
             Five instruments — the Generative AI Interim Measures, the Deep Synthesis Provisions, the AIGC Labeling
-            Measures, GB 45438-2025, and the Personal Information Protection Law — encoded as 11 norms and 12 controls.
+            Measures, GB 45438-2025, and the Personal Information Protection Law — encoded as 11 norms and 13 controls.
             All records are synthetic. Interpretations are mine; independent legal review is still pending. This is a
             research prototype, not legal advice or a compliance product.
           </p>

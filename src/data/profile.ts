@@ -82,7 +82,7 @@ export const research: ResearchEntry[] = [
     venue: "Paper in revision · 2026",
     title: "China AIGC Legal-Clause-to-Control Framework",
     summary:
-      "When can software close a legal check? Separates applicability, evidence testing, and final review for Chinese AIGC rules; five of 11 targeted counterexamples exposed unexpected decisions.",
+      "When can software close a legal check? Separates applicability, evidence testing, and final review for Chinese AIGC rules; targeted counterexamples found five defects that 21 designed cases missed.",
     href: "/research/china-aigc-legal-clause-to-control",
     image: { src: "/images/work/china-method.jpg", alt: "Six-step method from formal legal provision to human final conclusion" },
     links: [
@@ -141,7 +141,7 @@ export const projects: ProjectEntry[] = [
     title: "AI-Generated Actor Compliance Assessment",
     status: "Working prototype",
     summary:
-      "Can a verified agreement still exclude an ad? Change three permissions in an interactive example and compare eight decisions from the Python and browser engines.",
+      "Can this face or voice be used, and who can prove it? Scoped consent records, evidence gates, and 13 rules with PRC legal bases; independent expected-outcome tests caught three wrong approvals that a 600-case parity test had passed.",
     href: "/work/ai-generated-actor-compliance",
     tags: ["FastAPI", "Pydantic", "SQLite", "JSON Schema"],
     image: {
