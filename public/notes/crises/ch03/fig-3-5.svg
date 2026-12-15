@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
 <rect width="760" height="280" fill="#ffffff"/>
 <text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">一笔房贷，经过几道转手打包，最后到了全世界投资者手里</text>
-<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">证券化的简化示意；每一道转手，风险都离最初放贷的人更远一步</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">一条可能的证券化路径。放贷机构也可能保留部分风险，或负有购回义务。</text>
 <rect x="16.0" y="88.0" width="128.0" height="100.0" rx="8" fill="#f3efe8" stroke="#a8a29e" stroke-width="1.25"/>
 <text x="80.0" y="118.0" font-size="14" fill="#18181b" text-anchor="middle" font-weight="600">购房者</text>
 <text x="80.0" y="146.0" font-size="12" fill="#3f3f46" text-anchor="middle" font-weight="400">借钱买房</text>
@@ -25,7 +25,7 @@
 <rect x="616.0" y="88.0" width="128.0" height="100.0" rx="8" fill="#e8eef3" stroke="#2f5574" stroke-width="1.25"/>
 <text x="680.0" y="118.0" font-size="14" fill="#18181b" text-anchor="middle" font-weight="600">全球投资者</text>
 <text x="680.0" y="146.0" font-size="12" fill="#3f3f46" text-anchor="middle" font-weight="400">银行、基金、保险</text>
-<text x="680.0" y="166.0" font-size="12" fill="#3f3f46" text-anchor="middle" font-weight="400">收房贷的利息</text>
+<text x="680.0" y="166.0" font-size="12" fill="#3f3f46" text-anchor="middle" font-weight="400">分得本息</text>
 <path d="M26 226H734m-8 -5l8 5l-8 5" fill="none" stroke="#a8a29e" stroke-width="1.25"/>
-<text x="380.0" y="254.0" font-size="12" fill="#71717a" text-anchor="middle" font-weight="400">借款人的还款，以及还不上时的损失，都沿着这条链一路传到最右边</text>
+<text x="380.0" y="254.0" font-size="12" fill="#71717a" text-anchor="middle" font-weight="400">借款人的还款为投资者提供现金流。发生损失时，先由约定的劣后层承担。</text>
 </svg>
