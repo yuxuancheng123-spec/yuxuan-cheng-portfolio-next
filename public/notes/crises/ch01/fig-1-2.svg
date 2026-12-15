@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
 <rect width="760" height="480" fill="#ffffff"/>
-<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">成长股和加密最先见顶，标普最晚见顶、也最早见底</text>
+<text x="24.0" y="32.0" font-size="17" fill="#18181b" text-anchor="start" font-weight="600">纳指与标普都在美联储首次加息生效前见顶</text>
 <text x="24.0" y="56.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">2021 年 11 月至 2022 年 12 月关键节点；菱形为市场高低点，圆点为政策与冲击事件</text>
 <line x1="230.0" y1="98.0" x2="230.0" y2="450.0" stroke="#ebe6de" stroke-width="1"/>
 <text x="230.0" y="88.0" font-size="11" fill="#71717a" text-anchor="middle" font-weight="400">21年11月</text>
@@ -33,11 +33,11 @@
 <line x1="230.0" y1="202.0" x2="354.5" y2="202.0" stroke="#ebe6de" stroke-width="1"/>
 <circle cx="354.5" cy="202.0" r="5.5" fill="#b8b2a7"/>
 <text x="366.5" y="206.0" font-size="11.5" fill="#71717a" text-anchor="start" font-weight="400">2月24日</text>
-<text x="24.0" y="206.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">俄乌战争爆发</text>
+<text x="24.0" y="206.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">俄罗斯全面入侵乌克兰</text>
 <line x1="230.0" y1="228.0" x2="377.2" y2="228.0" stroke="#ebe6de" stroke-width="1"/>
 <circle cx="377.2" cy="228.0" r="5.5" fill="#b8b2a7"/>
 <text x="389.2" y="232.0" font-size="11.5" fill="#71717a" text-anchor="start" font-weight="400">3月17日</text>
-<text x="24.0" y="232.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">美联储首次加息</text>
+<text x="24.0" y="232.0" font-size="12.5" fill="#71717a" text-anchor="start" font-weight="400">美联储首次加息生效</text>
 <line x1="230.0" y1="254.0" x2="434.6" y2="254.0" stroke="#ebe6de" stroke-width="1"/>
 <circle cx="434.6" cy="254.0" r="5.5" fill="#b8b2a7"/>
 <text x="446.6" y="258.0" font-size="11.5" fill="#71717a" text-anchor="start" font-weight="400">5月9日</text>
